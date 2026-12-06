@@ -1,0 +1,1416 @@
+<!DOCTYPE html>
+
+<html dir="rtl" lang="ar"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>منيو مطعم الروبي - سمالوط | قائمة الطعام والأسعار وطلب الدليفري</title>
+  <meta name="description" content="المنيو التفاعلي الرسمي لمطعم الروبي في سمالوط - المنيا. تصفح أحدث أسعار البروست، المشويات على الفحم، الشاورما السوري، السندوتشات، البيتزا، والكريب واطلب دليفري أونلاين بسهولة."/>
+  <meta name="keywords" content="مطعم الروبي, منيو مطعم الروبي, مطعم الروبي سمالوط, مطاعم سمالوط, دليفري سمالوط, بروست, مشويات, شاورما سوري, بيتزا وكريب, Ruby Restaurant Samalut"/>
+  <meta name="author" content="مطعم الروبي - سمالوط"/>
+  <meta name="robots" content="index, follow, max-image-preview:large"/>
+  <meta name="theme-color" content="#FF6B00"/>
+
+  <!-- Open Graph / Facebook & WhatsApp -->
+  <meta property="og:type" content="restaurant.restaurant"/>
+  <meta property="og:locale" content="ar_EG"/>
+  <meta property="og:site_name" content="مطعم الروبي | Ruby Restaurant"/>
+  <meta property="og:title" content="منيو مطعم الروبي - سمالوط | قائمة الطعام والأسعار والدليفري"/>
+  <meta property="og:description" content="اطلب أشهى وجبات البروست، المشويات، الشاورما السوري، البيتزا والكريب من مطعم الروبي بسمالوط. تصفح المنيو التفاعلي والأسعار واطلب دليفري الآن."/>
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image"/>
+  <meta name="twitter:title" content="منيو مطعم الروبي - سمالوط | قائمة الطعام والأسعار"/>
+  <meta name="twitter:description" content="تصفح منيو مطعم الروبي التفاعلي في سمالوط بأحدث الأسعار واطلب وجبتك دليفري مباشرة."/>
+
+  <!-- Structured Data (Schema.org) for Local Restaurant & Menu -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Restaurant",
+    "name": "مطعم الروبي - Ruby Restaurant",
+    "servesCuisine": ["مشويات", "بروست", "شاورما سوري", "بيتزا", "كريب", "سندوتشات"],
+    "telephone": "+201125361492",
+    "priceRange": "$$",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "سمالوط",
+      "addressRegion": "المنيا",
+      "addressCountry": "EG"
+    },
+    "hasMenu": {
+      "@type": "Menu",
+      "name": "قائمة طعام مطعم الروبي",
+      "hasMenuSection": [
+        { "@type": "MenuSection", "name": "قسم الوجبات والبروست" },
+        { "@type": "MenuSection", "name": "المشويات على الفحم" },
+        { "@type": "MenuSection", "name": "السوري والشاورما" },
+        { "@type": "MenuSection", "name": "السندوتشات" },
+        { "@type": "MenuSection", "name": "البيتزا والكريب" },
+        { "@type": "MenuSection", "name": "الإضافات والمقبلات" }
+      ]
+    }
+  }
+  </script>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet"/>
+<script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            cairo: ['Cairo', 'sans-serif'],
+          },
+          colors: {
+            ruby: {
+              orange: '#FF6B00',
+              amber: '#FF8800',
+              dark: '#111215',
+              card: '#1A1C23',
+              border: '#2A2E39',
+              gold: '#F59E0B'
+            }
+          },
+          animation: {
+            'gradient-y': 'gradientY 8s ease infinite',
+            'float-slow': 'float 4s ease-in-out infinite',
+            'pulse-glow': 'pulseGlow 2.5s infinite',
+            'shimmer': 'shimmer 2.5s infinite',
+          },
+          keyframes: {
+            gradientY: {
+              '0%, 100%': { backgroundPosition: 'center 0%' },
+              '50%': { backgroundPosition: 'center 100%' },
+            },
+            float: {
+              '0%, 100%': { transform: 'translateY(0px)' },
+              '50%': { transform: 'translateY(-10px)' },
+            },
+            pulseGlow: {
+              '0%, 100%': { boxShadow: '0 0 15px rgba(255, 107, 0, 0.4)' },
+              '50%': { boxShadow: '0 0 35px rgba(255, 107, 0, 0.85)' },
+            },
+            shimmer: {
+              '100%': { transform: 'translateX(100%)' }
+            }
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    html {
+      scroll-behavior: smooth;
+    }
+    body {
+      font-family: 'Cairo', sans-serif;
+      background-color: #0d0e12;
+      color: #f3f4f6;
+      overflow-x: hidden;
+    }
+    
+    /* Animated Gradient Background Moving Up & Down */
+    .bg-animated-flow {
+      background: linear-gradient(180deg, #0b0c10 0%, #1c0e05 25%, #0f1015 50%, #2a1403 75%, #090a0d 100%);
+      background-size: 100% 400%;
+      animation: gradientY 12s ease-in-out infinite;
+    }
+
+    /* Hide scrollbars for smooth category swipe on mobile */
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+
+    /* Glow utilities */
+    .glow-orange {
+      filter: drop-shadow(0 0 18px rgba(255, 107, 0, 0.6));
+    }
+    
+    .glow-orange-box {
+      box-shadow: 0 10px 30px -10px rgba(255, 107, 0, 0.5);
+    }
+    
+    /* Custom Scrollbar */
+    ::-webkit-scrollbar {
+      width: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #111215;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #FF6B00;
+      border-radius: 4px;
+    }
+    
+    /* Active Category Button */
+    .category-btn.active {
+      background: linear-gradient(135deg, #FF6B00 0%, #FF8800 100%) !important;
+      color: #ffffff !important;
+      box-shadow: 0 4px 20px rgba(255, 107, 0, 0.55);
+      border-color: #FF8800 !important;
+      transform: scale(1.05);
+    }
+
+    /* Cart highlight animation on scroll to form */
+    .highlight-glow {
+      box-shadow: 0 0 45px rgba(255, 107, 0, 0.9) !important;
+      border-color: #FF8800 !important;
+      transition: all 0.5s ease-in-out;
+    }
+
+    /* Item Card Hover Transition */
+    .meal-card {
+      transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+    .meal-card:hover {
+      transform: translateY(-6px) scale(1.015);
+      border-color: rgba(255, 107, 0, 0.8);
+      box-shadow: 0 16px 36px -8px rgba(255, 107, 0, 0.35);
+    }
+  </style>
+</head>
+<body class="bg-animated-flow min-h-screen text-gray-100 flex flex-col justify-between selection:bg-ruby-orange selection:text-white">
+<!-- Floating Delivery Header / Top Bar (Fully Responsive) -->
+<div class="bg-gradient-to-r from-orange-600 via-amber-500 to-orange-600 text-black py-2 px-3 sm:px-4 text-center font-bold text-xs sm:text-sm tracking-wide shadow-md relative z-50">
+<div class="max-w-7xl mx-auto flex flex-wrap items-center justify-center gap-2 sm:gap-4">
+<span class="inline-flex items-center px-2 py-0.5 rounded text-[10px] sm:text-xs font-black bg-black text-amber-400 animate-pulse whitespace-nowrap">
+      متاح خدمة توصيل
+    </span>
+<a class="flex items-center gap-1.5 sm:gap-2 font-black text-xs sm:text-sm md:text-base hover:text-white transition-colors cursor-pointer group" href="tel:01125361492" onclick="window.location.href='tel:01125361492'" title="اضغط للاتصال المباشر برقم التوصيل">
+<i class="fa-solid fa-phone-volume animate-bounce group-hover:scale-125 transition-transform text-xs sm:text-sm"></i>
+<span>رقم التوصيل:</span>
+<span class="tracking-widest font-mono text-sm sm:text-base md:text-lg underline underline-offset-2">01125361492</span>
+</a>
+<span class="hidden sm:inline-block text-neutral-800">|</span>
+<span class="hidden sm:flex items-center gap-1 font-semibold text-xs text-neutral-950">
+<i class="fa-solid fa-location-dot"></i> المنيا - سمالوط - مطعم الروبي
+    </span>
+</div>
+</div>
+<!-- Main Navigation Bar with Mobile Drawer Menu -->
+<header class="sticky top-0 z-40 bg-zinc-950/95 backdrop-blur-xl border-b border-orange-500/20 shadow-2xl">
+<div class="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 h-16 sm:h-20 flex items-center justify-between">
+<!-- Brand Logo & Identity -->
+<a class="flex items-center gap-2.5 sm:gap-3 cursor-pointer group text-right shrink-0" href="#menu-section">
+<div class="w-10 h-10 sm:w-12 sm:h-12 rounded-xl sm:rounded-2xl bg-gradient-to-tr from-amber-600 to-orange-500 flex items-center justify-center shadow-lg shadow-orange-500/30 group-hover:rotate-12 transition-transform duration-300 border border-orange-400">
+<i class="fa-solid fa-utensils text-white text-base sm:text-xl"></i>
+</div>
+<div>
+<div class="flex items-center gap-1.5">
+<h1 class="text-lg sm:text-2xl font-black tracking-tight text-white group-hover:text-orange-400 transition-colors">
+            مطعم الروبي
+          </h1>
+<span class="text-[10px] sm:text-xs px-1.5 sm:px-2 py-0.5 rounded-full bg-orange-500/20 text-orange-400 font-bold border border-orange-500/30">
+            RUBY
+          </span>
+</div>
+<p class="text-[10px] sm:text-xs text-neutral-400 font-medium hidden xs:block">أشهى المشويات والبروست والشاورما</p>
+</div>
+</a>
+<!-- Quick Nav Links for Desktop & Large Screens -->
+<nav class="hidden lg:flex items-center gap-6 xl:gap-7 font-bold text-sm">
+<a class="text-white hover:text-orange-400 transition-colors flex items-center gap-1.5 cursor-pointer" href="#menu-section">
+<i class="fa-solid fa-book-open text-orange-500"></i> المنيو الكامل
+      </a>
+<a class="text-neutral-400 hover:text-orange-400 transition-colors flex items-center gap-1.5 cursor-pointer" href="#paper-menu-section" onclick="document.getElementById('paper-menu-section').scrollIntoView({behavior: 'smooth'})">
+<i class="fa-solid fa-image text-orange-500"></i> صور المنيو الورقي
+      </a>
+<a class="text-neutral-200 hover:text-orange-400 bg-orange-500/10 hover:bg-orange-500/20 px-3 py-1.5 rounded-xl border border-orange-500/30 transition-all flex items-center gap-2 cursor-pointer font-bold" href="tel:01125361492" onclick="window.location.href='tel:01125361492'" title="اتصل برقم التوصيل 01125361492">
+<i class="fa-solid fa-phone-volume text-orange-500 animate-pulse"></i>
+<span>اتصل بنا (01125361492)</span>
+</a>
+<button class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-black text-amber-300 bg-amber-500/10 hover:bg-amber-500/20 border border-amber-500/40 hover:border-amber-400 transition-all hover:scale-105 cursor-pointer" onclick="openDevModal()" title="المبرمج ومطور الموقع" type="button">
+<i class="fa-solid fa-code text-amber-400"></i>
+<span>عن المبرمج: حازم الجارحي</span>
+</button>
+</nav>
+<!-- Header Actions (Cart Button + Direct Call + Mobile Hamburger Toggle) -->
+<div class="flex items-center gap-2 sm:gap-3">
+<!-- Direct Call Button (Quick call on Mobile) -->
+<a class="lg:hidden inline-flex items-center justify-center w-9 h-9 sm:w-10 sm:h-10 rounded-xl text-white bg-gradient-to-r from-orange-600 to-amber-500 border border-orange-400/50 shadow-md shadow-orange-600/30 active:scale-95 cursor-pointer" href="tel:01125361492" onclick="window.location.href='tel:01125361492'" title="اتصل بالدليفري 01125361492">
+<i class="fa-solid fa-phone-volume text-xs sm:text-sm animate-bounce"></i>
+</a>
+<!-- Cart Button (Always visible on all screen sizes) -->
+<button class="relative group inline-flex items-center gap-1.5 sm:gap-2 px-3 sm:px-5 py-2 sm:py-2.5 rounded-xl font-black text-xs sm:text-sm text-white overflow-hidden bg-gradient-to-r from-orange-600 via-amber-500 to-orange-600 hover:from-orange-500 hover:to-amber-500 transition-all duration-300 shadow-lg shadow-orange-600/40 active:scale-95 animate-pulse-glow border border-orange-400/50 cursor-pointer min-h-[38px] sm:min-h-[44px]" onclick="scrollToOrderForm()">
+<i class="fa-solid fa-cart-shopping text-xs sm:text-base group-hover:rotate-12 transition-transform"></i>
+<span>السلة (<span id="cart-count">0</span>)</span>
+</button>
+<!-- Hamburger Button (Mobile & Tablet) -->
+<button aria-label="القائمة" class="lg:hidden w-9 h-9 sm:w-10 sm:h-10 rounded-xl bg-neutral-900 border border-neutral-700 text-neutral-300 hover:text-white hover:border-orange-500 flex items-center justify-center transition-colors cursor-pointer" onclick="toggleMobileNav()" title="القائمة الرئيسية" type="button">
+<i class="fa-solid fa-bars text-base" id="mobile-menu-icon"></i>
+</button>
+</div>
+</div>
+<!-- Mobile Collapsible Navigation Menu -->
+<div class="lg:hidden hidden bg-neutral-950/98 border-t border-orange-500/20 px-4 py-4 space-y-3 shadow-2xl transition-all" id="mobile-nav-menu">
+<a class="flex items-center gap-3 px-3 py-2.5 rounded-xl font-bold text-sm text-white hover:bg-neutral-900 border border-transparent hover:border-neutral-800 transition-colors" href="#menu-section" onclick="closeMobileNav()">
+<i class="fa-solid fa-book-open text-orange-500 text-base w-5 text-center"></i>
+<span>المنيو الكامل والأسعار</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2.5 rounded-xl font-bold text-sm text-neutral-300 hover:bg-neutral-900 border border-transparent hover:border-neutral-800 transition-colors" href="#paper-menu-section" onclick="closeMobileNav(); document.getElementById('paper-menu-section').scrollIntoView({behavior: 'smooth'})">
+<i class="fa-solid fa-image text-orange-500 text-base w-5 text-center"></i>
+<span>صور المنيو الورقي الأصلي</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2.5 rounded-xl font-bold text-sm text-neutral-300 hover:bg-neutral-900 border border-transparent hover:border-neutral-800 transition-colors" href="#order-section" onclick="closeMobileNav(); scrollToOrderForm()">
+<i class="fa-solid fa-clipboard-check text-emerald-400 text-base w-5 text-center"></i>
+<span>طلب دليفري وتأكيد السلة</span>
+</a>
+<a class="flex items-center justify-between px-3 py-2.5 rounded-xl font-bold text-sm text-white bg-gradient-to-r from-orange-600 to-amber-500 shadow-md" href="tel:01125361492" onclick="window.location.href='tel:01125361492'">
+<div class="flex items-center gap-2">
+<i class="fa-solid fa-phone-volume animate-bounce"></i>
+<span>اتصل برقم التوصيل المباشر</span>
+</div>
+<span class="font-mono text-xs font-black">01125361492</span>
+</a>
+<button class="w-full flex items-center justify-between px-3 py-2.5 rounded-xl font-bold text-xs text-amber-300 bg-amber-500/15 border border-amber-500/30 hover:border-amber-400 transition-colors cursor-pointer" onclick="closeMobileNav(); openDevModal()" type="button">
+<div class="flex items-center gap-2">
+<i class="fa-solid fa-code text-amber-400"></i>
+<span>عن المبرمج ومطور الموقع: حازم الجارحي</span>
+</div>
+<i class="fa-solid fa-arrow-left text-[10px]"></i>
+</button>
+</div>
+</header>
+<!-- Hero Section with Responsive Stack & Original Photos -->
+<section class="relative py-8 sm:py-12 lg:py-16 overflow-hidden">
+<!-- Ambient glow circles -->
+<div class="absolute -top-32 left-1/4 w-72 sm:w-96 h-72 sm:h-96 bg-orange-600/20 rounded-full blur-3xl pointer-events-none"></div>
+<div class="absolute bottom-0 right-10 w-64 sm:w-80 h-64 sm:h-80 bg-amber-500/15 rounded-full blur-3xl pointer-events-none"></div>
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
+<!-- Right side (in RTL): Hero Text -->
+<div class="lg:col-span-7 space-y-4 sm:space-y-6 text-center lg:text-right">
+<div class="inline-flex items-center gap-2 px-3 sm:px-4 py-1 sm:py-1.5 rounded-full bg-orange-500/10 border border-orange-500/30 text-orange-400 font-bold text-[11px] sm:text-xs tracking-wider uppercase backdrop-blur-md">
+<i class="fa-solid fa-fire text-orange-500"></i> المذاق الأصلي والجودة رقم #1
+        </div>
+<h2 class="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-black leading-tight sm:leading-tight lg:leading-tight text-white">
+          أشهى الوجبات في <br class="hidden sm:inline"/>
+<span class="text-transparent bg-clip-text bg-gradient-to-l from-orange-400 via-amber-300 to-orange-500">
+            مطعم الروبي - سمالوط
+          </span>
+</h2>
+<p class="text-sm sm:text-base md:text-lg text-neutral-300 max-w-2xl font-medium leading-relaxed mx-auto lg:mx-0">
+          استمتع بألذ مشويات الفحم، بروست مقرمش، شاورما سوري طازة، ساندوتشات كبدة وكفتة، بيتزا وكريب سخن يوصلك لحد باب البيت بسرعة مع خدمة التوصيل المتميزة!
+        </p>
+<!-- Action Buttons with Direct Delivery Call & WhatsApp -->
+<div class="flex flex-col sm:flex-row flex-wrap items-stretch sm:items-center justify-center lg:justify-start gap-2.5 sm:gap-3.5 pt-2">
+<a class="w-full sm:w-auto min-h-[46px] px-6 sm:px-7 py-3 rounded-xl font-black text-sm sm:text-base text-white bg-gradient-to-r from-orange-600 to-amber-500 hover:from-orange-500 hover:to-amber-400 shadow-xl shadow-orange-600/40 hover:-translate-y-1 transition-all duration-300 flex items-center justify-center gap-2 border border-orange-400/50 cursor-pointer" href="#menu-section">
+<i class="fa-solid fa-utensils"></i>
+<span>تصفح قائمة الطعام</span>
+</a>
+<a class="w-full sm:w-auto min-h-[46px] px-5 sm:px-6 py-3 rounded-xl font-black text-sm sm:text-base text-white bg-gradient-to-r from-amber-600 to-orange-600 hover:from-amber-500 hover:to-orange-500 shadow-xl shadow-orange-600/30 hover:-translate-y-1 transition-all duration-300 flex items-center justify-center gap-2 border border-amber-400/50 cursor-pointer" href="tel:01125361492" onclick="window.location.href='tel:01125361492'" title="اتصال مباشر برقم الدليفري 01125361492">
+<i class="fa-solid fa-phone-volume animate-bounce"></i>
+<span>اتصل الآن: 01125361492</span>
+</a>
+<button class="w-full sm:w-auto min-h-[46px] px-5 sm:px-6 py-3 rounded-xl font-bold text-sm sm:text-base text-gray-200 bg-neutral-900/90 hover:bg-neutral-800 hover:text-white border border-neutral-700 hover:border-orange-500/50 backdrop-blur-md hover:-translate-y-1 transition-all duration-300 flex items-center justify-center gap-2 cursor-pointer" onclick="scrollToOrderForm()">
+<i class="fa-brands fa-whatsapp text-emerald-400 text-lg"></i>
+<span>اطلب دليفري أونلاين</span>
+</button>
+</div>
+<!-- Responsive Feature Badges (2 columns on mobile, 4 columns on desktop) -->
+<div class="pt-4 sm:pt-6 grid grid-cols-2 md:grid-cols-4 gap-2.5 sm:gap-3 max-w-2xl mx-auto lg:mx-0">
+<a class="text-center p-3 rounded-xl bg-neutral-900/60 hover:bg-neutral-800/80 border border-neutral-800 hover:border-orange-500/40 backdrop-blur-sm transition-all block group" href="tel:01125361492" onclick="window.location.href='tel:01125361492'" title="اتصل لطلب التوصيل 01125361492">
+<i class="fa-solid fa-motorcycle text-orange-400 text-lg sm:text-xl mb-1 group-hover:scale-110 transition-transform"></i>
+<div class="text-xs font-bold text-neutral-200">توصيل سريع</div>
+<div class="text-[10px] text-neutral-400 font-mono">01125361492</div>
+</a>
+<a class="text-center p-3 rounded-xl bg-neutral-900/60 hover:bg-neutral-800/80 border border-neutral-800 hover:border-amber-500/40 backdrop-blur-sm transition-all block group" href="#menu-section">
+<i class="fa-solid fa-certificate text-amber-400 text-lg sm:text-xl mb-1 group-hover:scale-110 transition-transform"></i>
+<div class="text-xs font-bold text-neutral-200">لحوم طازة</div>
+<div class="text-[10px] text-neutral-400">أعلى نظافة</div>
+</a>
+<a class="text-center p-3 rounded-xl bg-neutral-900/60 hover:bg-neutral-800/80 border border-neutral-800 hover:border-emerald-500/40 backdrop-blur-sm transition-all block group" href="#menu-section">
+<i class="fa-solid fa-tag text-emerald-400 text-lg sm:text-xl mb-1 group-hover:scale-110 transition-transform"></i>
+<div class="text-xs font-bold text-neutral-200">أفضل الأسعار</div>
+<div class="text-[10px] text-neutral-400">عروض توفير</div>
+</a>
+<a class="text-center p-3 rounded-xl bg-neutral-900/60 hover:bg-neutral-800/80 border border-neutral-800 hover:border-orange-500/40 backdrop-blur-sm transition-all block group" href="#paper-menu-section">
+<i class="fa-solid fa-fire-burner text-orange-400 text-lg sm:text-xl mb-1 group-hover:scale-110 transition-transform"></i>
+<div class="text-xs font-bold text-neutral-200">سخن وطازة</div>
+<div class="text-[10px] text-neutral-400">مشويات وفحم</div>
+</a>
+</div>
+</div>
+<!-- Left side (in RTL): Interactive visual preview using actual menu photo -->
+<div class="lg:col-span-5 relative flex justify-center mt-4 lg:mt-0">
+<div class="relative w-full max-w-sm sm:max-w-md">
+<!-- Pulsing outer glow -->
+<div class="absolute inset-0 bg-gradient-to-r from-orange-500 to-amber-600 rounded-3xl blur-2xl opacity-40 animate-pulse"></div>
+<!-- Card Frame showcasing original menu hero -->
+<div class="relative rounded-3xl p-2.5 sm:p-3 bg-gradient-to-b from-neutral-800 to-neutral-950 border border-orange-500/40 shadow-2xl overflow-hidden group">
+<div class="relative rounded-2xl overflow-hidden h-[340px] sm:h-[420px] bg-neutral-950 flex items-center justify-center">
+<img alt="منيو مطعم الروبي" class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD3JPl1Ixm59EjiFj4JPSp02NpaBoyvWh9TLnnlrcQuPtkiz7TIjBrpaUd2MoWS1vIzxz1DwCcG-9WcAn7-TUYRvH_w4pUWdZ0WqfBSXjOg_ssq4ooUppdWESA4KKPvWZVvZ9RV-kxr54rjICDGiTSRNQ9OJ0lO_JEtJ3bt77O_osV8a1WoHd9JceSFU-noerkqtl4Fzvm-HUacMQLFaLGV9nx3y5ifPawNlI9V4JEv2hD5anSw22Mf8g"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/20 to-transparent flex flex-col justify-end p-4 sm:p-5">
+<span class="inline-block px-3 py-1 bg-orange-600 text-white text-[11px] sm:text-xs font-black rounded-lg w-max mb-1.5 shadow">
+                  مطعم الروبي يرحب بكم
+                </span>
+<a class="text-white text-xs sm:text-sm font-bold hover:text-amber-400 transition-colors flex items-center gap-1.5 cursor-pointer" href="tel:01125361492" onclick="window.location.href='tel:01125361492'">
+<i class="fa-solid fa-phone-volume text-orange-400 text-xs"></i>
+<span>سمالوط - التوصيل: <span class="font-mono text-amber-300">01125361492</span></span>
+</a>
+</div>
+</div>
+<!-- Floating meal badge -->
+<a class="absolute -bottom-2 -left-2 sm:-bottom-3 sm:-left-3 bg-neutral-900/95 border border-orange-500 p-2 sm:p-3 rounded-xl sm:rounded-2xl shadow-xl flex items-center gap-2 sm:gap-3 backdrop-blur-md hover:border-amber-400 transition-colors" href="#menu-section">
+<div class="w-8 h-8 sm:w-10 sm:h-10 rounded-lg sm:rounded-xl bg-orange-500/20 text-orange-400 flex items-center justify-center font-black">
+<i class="fa-solid fa-drumstick-bite text-sm sm:text-lg"></i>
+</div>
+<div>
+<div class="text-[10px] sm:text-xs text-neutral-400">وجبات البروست والمشويات</div>
+<div class="text-xs sm:text-sm font-black text-amber-400">طعم وقرمشة لا تقاوم</div>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Menu Section with Dynamic Category Filtering and Smooth Touch Scrolling -->
+<section class="py-10 sm:py-14 relative z-20 border-t border-neutral-800/80 bg-black/40" id="menu-section">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<!-- Section Title -->
+<div class="text-center max-w-2xl mx-auto mb-6 sm:mb-10 space-y-2 sm:space-y-3">
+<span class="text-xs font-black tracking-widest text-orange-400 uppercase bg-orange-500/10 px-3 py-1 rounded-full border border-orange-500/20">
+        قائمة طعام الروبي
+      </span>
+<h3 class="text-2xl sm:text-3xl lg:text-4xl font-black text-white">اختر وجبتك المفضلة</h3>
+<p class="text-neutral-400 text-xs sm:text-sm">تصفح أصناف المنيو بالأسعار الرسمية واضغط على أي وجبة لإضافتها لطلبك فوراً مع التحكم في الكمية وحساب الإجمالي</p>
+</div>
+<!-- Responsive Categories Filter: Horizontally scrollable on mobile without scrollbar, wrapped cleanly on larger screens -->
+<div class="flex items-center gap-2 sm:gap-2.5 overflow-x-auto no-scrollbar py-2 px-1 mb-8 sm:mb-10 justify-start sm:justify-center scroll-smooth -mx-4 px-4 sm:mx-0" id="category-tabs">
+<button class="category-btn active shrink-0 px-3.5 sm:px-5 py-2 sm:py-2.5 rounded-xl font-bold text-xs sm:text-sm border border-neutral-700 bg-neutral-900 text-neutral-300 hover:border-orange-500 hover:text-white transition-all duration-200 cursor-pointer min-h-[40px]" onclick="filterCategory('all', this)" type="button">
+<i class="fa-solid fa-border-all ml-1.5"></i> الكل
+      </button>
+<button class="category-btn shrink-0 px-3.5 sm:px-5 py-2 sm:py-2.5 rounded-xl font-bold text-xs sm:text-sm border border-neutral-700 bg-neutral-900 text-neutral-300 hover:border-orange-500 hover:text-white transition-all duration-200 cursor-pointer min-h-[40px]" onclick="filterCategory('broast', this)" type="button">
+<i class="fa-solid fa-drumstick-bite ml-1.5 text-amber-500"></i> الوجبات والبروست
+      </button>
+<button class="category-btn shrink-0 px-3.5 sm:px-5 py-2 sm:py-2.5 rounded-xl font-bold text-xs sm:text-sm border border-neutral-700 bg-neutral-900 text-neutral-300 hover:border-orange-500 hover:text-white transition-all duration-200 cursor-pointer min-h-[40px]" onclick="filterCategory('grills', this)" type="button">
+<i class="fa-solid fa-fire ml-1.5 text-red-500"></i> المشويات
+      </button>
+<button class="category-btn shrink-0 px-3.5 sm:px-5 py-2 sm:py-2.5 rounded-xl font-bold text-xs sm:text-sm border border-neutral-700 bg-neutral-900 text-neutral-300 hover:border-orange-500 hover:text-white transition-all duration-200 cursor-pointer min-h-[40px]" onclick="filterCategory('syrian', this)" type="button">
+<i class="fa-solid fa-layer-group ml-1.5 text-orange-400"></i> السوري والشاورما
+      </button>
+<button class="category-btn shrink-0 px-3.5 sm:px-5 py-2 sm:py-2.5 rounded-xl font-bold text-xs sm:text-sm border border-neutral-700 bg-neutral-900 text-neutral-300 hover:border-orange-500 hover:text-white transition-all duration-200 cursor-pointer min-h-[40px]" onclick="filterCategory('sandwiches', this)" type="button">
+<i class="fa-solid fa-burger ml-1.5 text-amber-400"></i> سندوتشات
+      </button>
+<button class="category-btn shrink-0 px-3.5 sm:px-5 py-2 sm:py-2.5 rounded-xl font-bold text-xs sm:text-sm border border-neutral-700 bg-neutral-900 text-neutral-300 hover:border-orange-500 hover:text-white transition-all duration-200 cursor-pointer min-h-[40px]" onclick="filterCategory('pizza_crepe', this)" type="button">
+<i class="fa-solid fa-pizza-slice ml-1.5 text-yellow-500"></i> بيتزا وكريب
+      </button>
+<button class="category-btn shrink-0 px-3.5 sm:px-5 py-2 sm:py-2.5 rounded-xl font-bold text-xs sm:text-sm border border-neutral-700 bg-neutral-900 text-neutral-300 hover:border-orange-500 hover:text-white transition-all duration-200 cursor-pointer min-h-[40px]" onclick="filterCategory('addons', this)" type="button">
+<i class="fa-solid fa-bowl-rice ml-1.5 text-emerald-400"></i> الإضافات والمقبلات
+      </button>
+</div>
+<!-- Meal Cards Responsive Grid: 1 col on mobile, 2 on tablet, 3 on laptop, 4 on desktop -->
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4 sm:gap-6" id="meals-container">
+<!-- Broast & Meals -->
+<div class="meal-card rounded-2xl bg-neutral-900/90 border border-neutral-800 p-4 sm:p-5 flex flex-col justify-between" data-category="broast">
+<div>
+<div class="flex items-center justify-between mb-3">
+<span class="px-2.5 py-1 rounded-lg text-xs font-black bg-orange-500/20 text-orange-400 border border-orange-500/30">قسم الوجبات</span>
+<span class="text-xl font-black text-amber-400 font-mono">110 $</span>
+</div>
+<h4 class="text-base sm:text-lg font-black text-white mb-1.5">وجبة بروست 2 قطعه</h4>
+<p class="text-xs text-neutral-400 mb-4 leading-relaxed">قطع دجاج مقرمشة بتتبيلة خاصة + رز + سلطه + توميه + عيش</p>
+</div>
+<button class="add-to-cart-btn w-full min-h-[44px] py-2.5 rounded-xl font-bold text-sm bg-gradient-to-r from-orange-600 to-amber-500 hover:from-orange-500 hover:to-amber-400 text-white flex items-center justify-center gap-2 transition-all shadow-md active:scale-95 cursor-pointer" onclick="addToCart('وجبة بروست 2 قطعه', '110 $', 110, 'وجبات', this)" type="button">
+<i class="fa-solid fa-plus text-xs"></i> <span>أضف للطلب</span>
+</button>
+</div>
+<div class="meal-card rounded-2xl bg-neutral-900/90 border border-neutral-800 p-4 sm:p-5 flex flex-col justify-between" data-category="broast">
+<div>
+<div class="flex items-center justify-between mb-3">
+<span class="px-2.5 py-1 rounded-lg text-xs font-black bg-orange-500/20 text-orange-400 border border-orange-500/30">قسم الوجبات</span>
+<span class="text-xl font-black text-amber-400 font-mono">160 $</span>
+</div>
+<h4 class="text-base sm:text-lg font-black text-white mb-1.5">وجبة بروست 3 قطعه</h4>
+<p class="text-xs text-neutral-400 mb-4 leading-relaxed">3 قطع بروست كرسبي ذهبي + رز + سلطه + توميه + عيش</p>
+</div>
+<button class="add-to-cart-btn w-full min-h-[44px] py-2.5 rounded-xl font-bold text-sm bg-gradient-to-r from-orange-600 to-amber-500 hover:from-orange-500 hover:to-amber-400 text-white flex items-center justify-center gap-2 transition-all shadow-md active:scale-95 cursor-pointer" onclick="addToCart('وجبة بروست 3 قطعه', '160 $', 160, 'وجبات', this)" type="button">
+<i class="fa-solid fa-plus text-xs"></i> <span>أضف للطلب</span>
+</button>
+</div>
+<div class="meal-card rounded-2xl bg-neutral-900/90 border border-neutral-800 p-4 sm:p-5 flex flex-col justify-between" data-category="broast">
+<div>
+<div class="flex items-center justify-between mb-3">
+<span class="px-2.5 py-1 rounded-lg text-xs font-black bg-orange-500/20 text-orange-400 border border-orange-500/30">قسم الوجبات</span>
+<span class="text-xl font-black text-amber-400 font-mono">220 $</span>
+</div>
+<h4 class="text-base sm:text-lg font-black text-white mb-1.5">وجبة بروست 4 قطعه</h4>
+<p class="text-xs text-neutral-400 mb-4 leading-relaxed">وجبة عائلية مشبعة 4 قطع دجاج + رز + سلطه + توميه + عيش</p>
+</div>
+<button class="add-to-cart-btn w-full min-h-[44px] py-2.5 rounded-xl font-bold text-sm bg-gradient-to-r from-orange-600 to-amber-500 hover:from-orange-500 hover:to-amber-400 text-white flex items-center justify-center gap-2 transition-all shadow-md active:scale-95 cursor-pointer" onclick="addToCart('وجبة بروست 4 قطعه', '220 $', 220, 'وجبات', this)" type="button">
+<i class="fa-solid fa-plus text-xs"></i> <span>أضف للطلب</span>
+</button>
+</div>
+<div class="meal-card rounded-2xl bg-neutral-900/90 border border-neutral-800 p-4 sm:p-5 flex flex-col justify-between" data-category="broast">
+<div>
+<div class="flex items-center justify-between mb-3">
+<span class="px-2.5 py-1 rounded-lg text-xs font-black bg-orange-500/20 text-orange-400 border border-orange-500/30">قسم الوجبات</span>
+<span class="text-xl font-black text-amber-400 font-mono">حسب الطلب</span>
+</div>
+<h4 class="text-base sm:text-lg font-black text-white mb-1.5">وجبة زنجر سبايسي</h4>
+<p class="text-xs text-neutral-400 mb-4 leading-relaxed">صدور دجاج حارة مقرمشة بطعم لا يقاوم مع الإضافات</p>
+</div>
+<button class="add-to-cart-btn w-full min-h-[44px] py-2.5 rounded-xl font-bold text-sm bg-gradient-to-r from-orange-600 to-amber-500 hover:from-orange-500 hover:to-amber-400 text-white flex items-center justify-center gap-2 transition-all shadow-md active:scale-95 cursor-pointer" onclick="addToCart('وجبة زنجر سبايسي', 'حسب الطلب', 0, 'وجبات', this)" type="button">
+<i class="fa-solid fa-plus text-xs"></i> <span>أضف للطلب</span>
+</button>
+</div>
+<div class="meal-card rounded-2xl bg-neutral-900/90 border border-neutral-800 p-4 sm:p-5 flex flex-col justify-between" data-category="broast">
+<div>
+<div class="flex items-center justify-between mb-3">
+<span class="px-2.5 py-1 rounded-lg text-xs font-black bg-orange-500/20 text-orange-400 border border-orange-500/30">قسم الوجبات</span>
+<span class="text-xl font-black text-amber-400 font-mono">حسب الطلب</span>
+</div>
+<h4 class="text-base sm:text-lg font-black text-white mb-1.5">وجبة بانيه</h4>
+<p class="text-xs text-neutral-400 mb-4 leading-relaxed">بانيه ذهبي متبل بالتتبيلة السرية مع الأرز والإضافات</p>
+</div>
+<button class="add-to-cart-btn w-full min-h-[44px] py-2.5 rounded-xl font-bold text-sm bg-gradient-to-r from-orange-600 to-amber-500 hover:from-orange-500 hover:to-amber-400 text-white flex items-center justify-center gap-2 transition-all shadow-md active:scale-95 cursor-pointer" onclick="addToCart('وجبة بانيه', 'حسب الطلب', 0, 'وجبات', this)" type="button">
+<i class="fa-solid fa-plus text-xs"></i> <span>أضف للطلب</span>
+</button>
+</div>
+<!-- Grills (قسم المشويات) -->
+<div class="meal-card rounded-2xl bg-neutral-900/90 border border-neutral-800 p-4 sm:p-5 flex flex-col justify-between" data-category="grills">
+<div>
+<div class="flex items-center justify-between mb-3">
+<span class="px-2.5 py-1 rounded-lg text-xs font-black bg-red-500/20 text-red-400 border border-red-500/30">مشويات</span>
+<span class="text-xl font-black text-amber-400 font-mono">80 $</span>
+</div>
+<h4 class="text-base sm:text-lg font-black text-white mb-1.5">ربع دجاجه شيش</h4>
+<p class="text-xs text-neutral-400 mb-4 leading-relaxed">مشوية على الفحم بأعلى جودة مع السلطات والعيش</p>
+</div>
+<button class="add-to-cart-btn w-full min-h-[44px] py-2.5 rounded-xl font-bold text-sm bg-gradient-to-r from-orange-600 to-amber-500 hover:from-orange-500 hover:to-amber-400 text-white flex items-center justify-center gap-2 transition-all shadow-md active:scale-95 cursor-pointer" onclick="addToCart('ربع دجاجه شيش', '80 $', 80, 'مشويات', this)" type="button">
+<i class="fa-solid fa-plus text-xs"></i> <span>أضف للطلب</span>
+</button>
+</div>
+<div class="meal-card rounded-2xl bg-neutral-900/90 border border-neutral-800 p-4 sm:p-5 flex flex-col justify-between" data-category="grills">
+<div>
+<div class="flex items-center justify-between mb-3">
+<span class="px-2.5 py-1 rounded-lg text-xs font-black bg-red-500/20 text-red-400 border border-red-500/30">مشويات</span>
+<span class="text-xl font-black text-amber-400 font-mono">160 $</span>
+</div>
+<h4 class="text-base sm:text-lg font-black text-white mb-1.5">نص دجاجه شيش</h4>
+<p class="text-xs text-neutral-400 mb-4 leading-relaxed">نصف دجاجة شيش متبلة ومشوية على الفحم</p>
+</div>
+<button class="add-to-cart-btn w-full min-h-[44px] py-2.5 rounded-xl font-bold text-sm bg-gradient-to-r from-orange-600 to-amber-500 hover:from-orange-500 hover:to-amber-400 text-white flex items-center justify-center gap-2 transition-all shadow-md active:scale-95 cursor-pointer" onclick="addToCart('نص دجاجه شيش', '160 $', 160, 'مشويات', this)" type="button">
+<i class="fa-solid fa-plus text-xs"></i> <span>أضف للطلب</span>
+</button>
+</div>
+<div class="meal-card rounded-2xl bg-neutral-900/90 border border-neutral-800 p-4 sm:p-5 flex flex-col justify-between" data-category="grills">
+<div>
+<div class="flex items-center justify-between mb-3">
+<span class="px-2.5 py-1 rounded-lg text-xs font-black bg-red-500/20 text-red-400 border border-red-500/30">مشويات</span>
+<span class="text-xl font-black text-amber-400 font-mono">70 $</span>
+</div>
+<h4 class="text-base sm:text-lg font-black text-white mb-1.5">ربع دجاجه شوايه</h4>
+<p class="text-xs text-neutral-400 mb-4 leading-relaxed">دجاج شواية طري ولذيذ محمر بعناية</p>
+</div>
+<button class="add-to-cart-btn w-full min-h-[44px] py-2.5 rounded-xl font-bold text-sm bg-gradient-to-r from-orange-600 to-amber-500 hover:from-orange-500 hover:to-amber-400 text-white flex items-center justify-center gap-2 transition-all shadow-md active:scale-95 cursor-pointer" onclick="addToCart('ربع دجاجه شوايه', '70 $', 70, 'مشويات', this)" type="button">
+<i class="fa-solid fa-plus text-xs"></i> <span>أضف للطلب</span>
+</button>
+</div>
+<div class="meal-card rounded-2xl bg-neutral-900/90 border border-neutral-800 p-4 sm:p-5 flex flex-col justify-between" data-category="grills">
+<div>
+<div class="flex items-center justify-between mb-3">
+<span class="px-2.5 py-1 rounded-lg text-xs font-black bg-red-500/20 text-red-400 border border-red-500/30">مشويات</span>
+<span class="text-xl font-black text-amber-400 font-mono">140 $</span>
+</div>
+<h4 class="text-base sm:text-lg font-black text-white mb-1.5">نص دجاجه شوايه</h4>
+<p class="text-xs text-neutral-400 mb-4 leading-relaxed">نصف دجاجة محمرة شواية ساخنة مع مقبلاتها</p>
+</div>
+<button class="add-to-cart-btn w-full min-h-[44px] py-2.5 rounded-xl font-bold text-sm bg-gradient-to-r from-orange-600 to-amber-500 hover:from-orange-500 hover:to-amber-400 text-white flex items-center justify-center gap-2 transition-all shadow-md active:scale-95 cursor-pointer" onclick="addToCart('نص دجاجه شوايه', '140 $', 140, 'مشويات', this)" type="button">
+<i class="fa-solid fa-plus text-xs"></i> <span>أضف للطلب</span>
+</button>
+</div>
+<!-- Syrian Section (قسم السوري) -->
+<div class="meal-card rounded-2xl bg-neutral-900/90 border border-neutral-800 p-4 sm:p-5 flex flex-col justify-between" data-category="syrian">
+<div>
+<div class="flex items-center justify-between mb-3">
+<span class="px-2.5 py-1 rounded-lg text-xs font-black bg-orange-500/20 text-orange-400 border border-orange-500/30">قسم السوري</span>
+<span class="text-xs sm:text-sm font-black text-amber-400 font-mono">صغير / وسط / كبير</span>
+</div>
+<h4 class="text-base sm:text-lg font-black text-white mb-1.5">شاورما سوري</h4>
+<p class="text-xs text-neutral-400 mb-4 leading-relaxed">سيخ شاورما طازج متبل بالخلطة السورية وتومية الروبي الشهية</p>
+</div>
+<button class="add-to-cart-btn w-full min-h-[44px] py-2.5 rounded-xl font-bold text-sm bg-gradient-to-r from-orange-600 to-amber-500 hover:from-orange-500 hover:to-amber-400 text-white flex items-center justify-center gap-2 transition-all shadow-md active:scale-95 cursor-pointer" onclick="addToCart('شاورما سوري', 'حسب الحجم', 0, 'سوري', this)" type="button">
+<i class="fa-solid fa-plus text-xs"></i> <span>أضف للطلب</span>
+</button>
+</div>
+<div class="meal-card rounded-2xl bg-neutral-900/90 border border-neutral-800 p-4 sm:p-5 flex flex-col justify-between" data-category="syrian">
+<div>
+<div class="flex items-center justify-between mb-3">
+<span class="px-2.5 py-1 rounded-lg text-xs font-black bg-orange-500/20 text-orange-400 border border-orange-500/30">قسم السوري</span>
+<span class="text-xs sm:text-sm font-black text-amber-400 font-mono">صغير / كبير</span>
+</div>
+<h4 class="text-base sm:text-lg font-black text-white mb-1.5">كفته سوري</h4>
+<p class="text-xs text-neutral-400 mb-4 leading-relaxed">كفتة سورية مشوية ملفوفة بعيش سوري ساخن</p>
+</div>
+<button class="add-to-cart-btn w-full min-h-[44px] py-2.5 rounded-xl font-bold text-sm bg-gradient-to-r from-orange-600 to-amber-500 hover:from-orange-500 hover:to-amber-400 text-white flex items-center justify-center gap-2 transition-all shadow-md active:scale-95 cursor-pointer" onclick="addToCart('كفته سوري', 'حسب الحجم', 0, 'سوري', this)" type="button">
+<i class="fa-solid fa-plus text-xs"></i> <span>أضف للطلب</span>
+</button>
+</div>
+<div class="meal-card rounded-2xl bg-neutral-900/90 border border-neutral-800 p-4 sm:p-5 flex flex-col justify-between" data-category="syrian">
+<div>
+<div class="flex items-center justify-between mb-3">
+<span class="px-2.5 py-1 rounded-lg text-xs font-black bg-orange-500/20 text-orange-400 border border-orange-500/30">قسم السوري</span>
+<span class="text-xs sm:text-sm font-black text-amber-400 font-mono">صغير / كبير</span>
+</div>
+<h4 class="text-base sm:text-lg font-black text-white mb-1.5">برجر سوري</h4>
+<p class="text-xs text-neutral-400 mb-4 leading-relaxed">برجر لحم شهي على الطريقة السورية مع الصوصات</p>
+</div>
+<button class="add-to-cart-btn w-full min-h-[44px] py-2.5 rounded-xl font-bold text-sm bg-gradient-to-r from-orange-600 to-amber-500 hover:from-orange-500 hover:to-amber-400 text-white flex items-center justify-center gap-2 transition-all shadow-md active:scale-95 cursor-pointer" onclick="addToCart('برجر سوري', 'حسب الحجم', 0, 'سوري', this)" type="button">
+<i class="fa-solid fa-plus text-xs"></i> <span>أضف للطلب</span>
+</button>
+</div>
+<div class="meal-card rounded-2xl bg-neutral-900/90 border border-neutral-800 p-4 sm:p-5 flex flex-col justify-between" data-category="syrian">
+<div>
+<div class="flex items-center justify-between mb-3">
+<span class="px-2.5 py-1 rounded-lg text-xs font-black bg-orange-500/20 text-orange-400 border border-orange-500/30">قسم السوري</span>
+<span class="text-xs sm:text-sm font-black text-amber-400 font-mono">صغير / كبير</span>
+</div>
+<h4 class="text-base sm:text-lg font-black text-white mb-1.5">بانيه سوري &amp; بطاطس</h4>
+<p class="text-xs text-neutral-400 mb-4 leading-relaxed">ساندوتش بانيه مقرمش أو بطاطس سوري بتومية ومخلل</p>
+</div>
+<button class="add-to-cart-btn w-full min-h-[44px] py-2.5 rounded-xl font-bold text-sm bg-gradient-to-r from-orange-600 to-amber-500 hover:from-orange-500 hover:to-amber-400 text-white flex items-center justify-center gap-2 transition-all shadow-md active:scale-95 cursor-pointer" onclick="addToCart('ساندوتش سوري (بانيه/بطاطس)', 'حسب الحجم', 0, 'سوري', this)" type="button">
+<i class="fa-solid fa-plus text-xs"></i> <span>أضف للطلب</span>
+</button>
+</div>
+<!-- Sandwiches (سندوتشات) -->
+<div class="meal-card rounded-2xl bg-neutral-900/90 border border-neutral-800 p-4 sm:p-5 flex flex-col justify-between" data-category="sandwiches">
+<div>
+<div class="flex items-center justify-between mb-3">
+<span class="px-2.5 py-1 rounded-lg text-xs font-black bg-amber-500/20 text-amber-400 border border-amber-500/30">سندوتشات</span>
+<span class="text-xl font-black text-amber-400 font-mono">10 / 15 $</span>
+</div>
+<h4 class="text-base sm:text-lg font-black text-white mb-1.5">كبده مستورده (صغير / كبير)</h4>
+<p class="text-xs text-neutral-400 mb-4 leading-relaxed">كبدة إسكندراني متبلة بالفلفل والليمون والطحينة</p>
+</div>
+<button class="add-to-cart-btn w-full min-h-[44px] py-2.5 rounded-xl font-bold text-sm bg-gradient-to-r from-orange-600 to-amber-500 hover:from-orange-500 hover:to-amber-400 text-white flex items-center justify-center gap-2 transition-all shadow-md active:scale-95 cursor-pointer" onclick="addToCart('كبده مستورده', '15 $', 15, 'سندوتشات', this)" type="button">
+<i class="fa-solid fa-plus text-xs"></i> <span>أضف للطلب</span>
+</button>
+</div>
+<div class="meal-card rounded-2xl bg-neutral-900/90 border border-neutral-800 p-4 sm:p-5 flex flex-col justify-between" data-category="sandwiches">
+<div>
+<div class="flex items-center justify-between mb-3">
+<span class="px-2.5 py-1 rounded-lg text-xs font-black bg-amber-500/20 text-amber-400 border border-amber-500/30">سندوتشات</span>
+<span class="text-xl font-black text-amber-400 font-mono">15 / 20 $</span>
+</div>
+<h4 class="text-base sm:text-lg font-black text-white mb-1.5">كبده بلدي (صغير / كبير)</h4>
+<p class="text-xs text-neutral-400 mb-4 leading-relaxed">كبدة بلدي طازة مشوحة على الجريل بالزبدة والبهارات</p>
+</div>
+<button class="add-to-cart-btn w-full min-h-[44px] py-2.5 rounded-xl font-bold text-sm bg-gradient-to-r from-orange-600 to-amber-500 hover:from-orange-500 hover:to-amber-400 text-white flex items-center justify-center gap-2 transition-all shadow-md active:scale-95 cursor-pointer" onclick="addToCart('كبده بلدي', '20 $', 20, 'سندوتشات', this)" type="button">
+<i class="fa-solid fa-plus text-xs"></i> <span>أضف للطلب</span>
+</button>
+</div>
+<div class="meal-card rounded-2xl bg-neutral-900/90 border border-neutral-800 p-4 sm:p-5 flex flex-col justify-between" data-category="sandwiches">
+<div>
+<div class="flex items-center justify-between mb-3">
+<span class="px-2.5 py-1 rounded-lg text-xs font-black bg-amber-500/20 text-amber-400 border border-amber-500/30">سندوتشات</span>
+<span class="text-xl font-black text-amber-400 font-mono">10 / 15 $</span>
+</div>
+<h4 class="text-base sm:text-lg font-black text-white mb-1.5">كفته عاديه (صغير / كبير)</h4>
+<p class="text-xs text-neutral-400 mb-4 leading-relaxed">ساندوتش كفتة محمرة مع سلطة طحينة مميزة</p>
+</div>
+<button class="add-to-cart-btn w-full min-h-[44px] py-2.5 rounded-xl font-bold text-sm bg-gradient-to-r from-orange-600 to-amber-500 hover:from-orange-500 hover:to-amber-400 text-white flex items-center justify-center gap-2 transition-all shadow-md active:scale-95 cursor-pointer" onclick="addToCart('كفته عاديه', '15 $', 15, 'سندوتشات', this)" type="button">
+<i class="fa-solid fa-plus text-xs"></i> <span>أضف للطلب</span>
+</button>
+</div>
+<div class="meal-card rounded-2xl bg-neutral-900/90 border border-neutral-800 p-4 sm:p-5 flex flex-col justify-between" data-category="sandwiches">
+<div>
+<div class="flex items-center justify-between mb-3">
+<span class="px-2.5 py-1 rounded-lg text-xs font-black bg-amber-500/20 text-amber-400 border border-amber-500/30">سندوتشات</span>
+<span class="text-xl font-black text-amber-400 font-mono">15 / 20 $</span>
+</div>
+<h4 class="text-base sm:text-lg font-black text-white mb-1.5">كفته ع الفحم &amp; كلاوي</h4>
+<p class="text-xs text-neutral-400 mb-4 leading-relaxed">كفتة مشوية على الفحم أو ساندوتش كلاوي طازج</p>
+</div>
+<button class="add-to-cart-btn w-full min-h-[44px] py-2.5 rounded-xl font-bold text-sm bg-gradient-to-r from-orange-600 to-amber-500 hover:from-orange-500 hover:to-amber-400 text-white flex items-center justify-center gap-2 transition-all shadow-md active:scale-95 cursor-pointer" onclick="addToCart('كفته ع الفحم / كلاوي', '20 $', 20, 'سندوتشات', this)" type="button">
+<i class="fa-solid fa-plus text-xs"></i> <span>أضف للطلب</span>
+</button>
+</div>
+<div class="meal-card rounded-2xl bg-neutral-900/90 border border-neutral-800 p-4 sm:p-5 flex flex-col justify-between" data-category="sandwiches">
+<div>
+<div class="flex items-center justify-between mb-3">
+<span class="px-2.5 py-1 rounded-lg text-xs font-black bg-amber-500/20 text-amber-400 border border-amber-500/30">سندوتشات</span>
+<span class="text-xl font-black text-amber-400 font-mono">15 / 20 $</span>
+</div>
+<h4 class="text-base sm:text-lg font-black text-white mb-1.5">نيفه &amp; سمين (صغير / كبير)</h4>
+<p class="text-xs text-neutral-400 mb-4 leading-relaxed">لحوم بلدي مميزة ومتبلة على الأصول الشرقية</p>
+</div>
+<button class="add-to-cart-btn w-full min-h-[44px] py-2.5 rounded-xl font-bold text-sm bg-gradient-to-r from-orange-600 to-amber-500 hover:from-orange-500 hover:to-amber-400 text-white flex items-center justify-center gap-2 transition-all shadow-md active:scale-95 cursor-pointer" onclick="addToCart('نيفه / سمين', '20 $', 20, 'سندوتشات', this)" type="button">
+<i class="fa-solid fa-plus text-xs"></i> <span>أضف للطلب</span>
+</button>
+</div>
+<div class="meal-card rounded-2xl bg-neutral-900/90 border border-neutral-800 p-4 sm:p-5 flex flex-col justify-between" data-category="sandwiches">
+<div>
+<div class="flex items-center justify-between mb-3">
+<span class="px-2.5 py-1 rounded-lg text-xs font-black bg-amber-500/20 text-amber-400 border border-amber-500/30">سندوتشات</span>
+<span class="text-xl font-black text-amber-400 font-mono">10 / 20 $</span>
+</div>
+<h4 class="text-base sm:text-lg font-black text-white mb-1.5">برجر (عيش عادي / كايزر)</h4>
+<p class="text-xs text-neutral-400 mb-4 leading-relaxed">برجر شهي متوفر بعيش عادي (10/15$) أو عيش كايزر (15/20$)</p>
+</div>
+<button class="add-to-cart-btn w-full min-h-[44px] py-2.5 rounded-xl font-bold text-sm bg-gradient-to-r from-orange-600 to-amber-500 hover:from-orange-500 hover:to-amber-400 text-white flex items-center justify-center gap-2 transition-all shadow-md active:scale-95 cursor-pointer" onclick="addToCart('برجر (كايزر/عادي)', '20 $', 20, 'سندوتشات', this)" type="button">
+<i class="fa-solid fa-plus text-xs"></i> <span>أضف للطلب</span>
+</button>
+</div>
+<!-- Pizza & Crepe (بيتزا وكريب) -->
+<div class="meal-card rounded-2xl bg-neutral-900/90 border border-neutral-800 p-4 sm:p-5 flex flex-col justify-between" data-category="pizza_crepe">
+<div>
+<div class="flex items-center justify-between mb-3">
+<span class="px-2.5 py-1 rounded-lg text-xs font-black bg-yellow-500/20 text-yellow-400 border border-yellow-500/30">بيتزا وكريب</span>
+<span class="text-xs sm:text-sm font-black text-amber-400 font-mono">طازج وساخن</span>
+</div>
+<h4 class="text-base sm:text-lg font-black text-white mb-1.5">بيتزا (فراخ / لحمه / خضار / مارجريتا)</h4>
+<p class="text-xs text-neutral-400 mb-4 leading-relaxed">عجينة إيطالية هشة وجبنة موتزاريلا سايحة مع حشوتك المختارة</p>
+</div>
+<button class="add-to-cart-btn w-full min-h-[44px] py-2.5 rounded-xl font-bold text-sm bg-gradient-to-r from-orange-600 to-amber-500 hover:from-orange-500 hover:to-amber-400 text-white flex items-center justify-center gap-2 transition-all shadow-md active:scale-95 cursor-pointer" onclick="addToCart('بيتزا مشكل', 'حسب النوع', 0, 'بيتزا وكريب', this)" type="button">
+<i class="fa-solid fa-plus text-xs"></i> <span>أضف للطلب</span>
+</button>
+</div>
+<div class="meal-card rounded-2xl bg-neutral-900/90 border border-neutral-800 p-4 sm:p-5 flex flex-col justify-between" data-category="pizza_crepe">
+<div>
+<div class="flex items-center justify-between mb-3">
+<span class="px-2.5 py-1 rounded-lg text-xs font-black bg-yellow-500/20 text-yellow-400 border border-yellow-500/30">بيتزا وكريب</span>
+<span class="text-xs sm:text-sm font-black text-amber-400 font-mono">حلو وحادق</span>
+</div>
+<h4 class="text-base sm:text-lg font-black text-white mb-1.5">كريب (لحمه / فراخ / كبده / نوتيلا / فراوله)</h4>
+<p class="text-xs text-neutral-400 mb-4 leading-relaxed">كريب مقرمش غني بالحشوات اللذيذة حادق أو حلو بالنوتيلا والفراولة</p>
+</div>
+<button class="add-to-cart-btn w-full min-h-[44px] py-2.5 rounded-xl font-bold text-sm bg-gradient-to-r from-orange-600 to-amber-500 hover:from-orange-500 hover:to-amber-400 text-white flex items-center justify-center gap-2 transition-all shadow-md active:scale-95 cursor-pointer" onclick="addToCart('كريب مشكل', 'حسب النوع', 0, 'بيتزا وكريب', this)" type="button">
+<i class="fa-solid fa-plus text-xs"></i> <span>أضف للطلب</span>
+</button>
+</div>
+<!-- Addons (إضافات) -->
+<div class="meal-card rounded-2xl bg-neutral-900/90 border border-neutral-800 p-4 sm:p-5 flex flex-col justify-between" data-category="addons">
+<div>
+<div class="flex items-center justify-between mb-3">
+<span class="px-2.5 py-1 rounded-lg text-xs font-black bg-emerald-500/20 text-emerald-400 border border-emerald-500/30">إضافات</span>
+<span class="text-xl font-black text-amber-400 font-mono">15 $</span>
+</div>
+<h4 class="text-base sm:text-lg font-black text-white mb-1.5">طبق أرز بسمتي فاخر</h4>
+<p class="text-xs text-neutral-400 mb-4 leading-relaxed">أرز بسمتي أصفر مبهر ومفلفل بالخلطة السرية</p>
+</div>
+<button class="add-to-cart-btn w-full min-h-[44px] py-2.5 rounded-xl font-bold text-sm bg-gradient-to-r from-orange-600 to-amber-500 hover:from-orange-500 hover:to-amber-400 text-white flex items-center justify-center gap-2 transition-all shadow-md active:scale-95 cursor-pointer" onclick="addToCart('طبق أرز بسمتي', '15 $', 15, 'إضافات', this)" type="button">
+<i class="fa-solid fa-plus text-xs"></i> <span>أضف للطلب</span>
+</button>
+</div>
+<div class="meal-card rounded-2xl bg-neutral-900/90 border border-neutral-800 p-4 sm:p-5 flex flex-col justify-between" data-category="addons">
+<div>
+<div class="flex items-center justify-between mb-3">
+<span class="px-2.5 py-1 rounded-lg text-xs font-black bg-emerald-500/20 text-emerald-400 border border-emerald-500/30">إضافات</span>
+<span class="text-xl font-black text-amber-400 font-mono">15 $</span>
+</div>
+<h4 class="text-base sm:text-lg font-black text-white mb-1.5">توميه سورية أصلية</h4>
+<p class="text-xs text-neutral-400 mb-4 leading-relaxed">تومية كريمية ناعمة ولذيذة لا غنى عنها مع المشويات والبروست</p>
+</div>
+<button class="add-to-cart-btn w-full min-h-[44px] py-2.5 rounded-xl font-bold text-sm bg-gradient-to-r from-orange-600 to-amber-500 hover:from-orange-500 hover:to-amber-400 text-white flex items-center justify-center gap-2 transition-all shadow-md active:scale-95 cursor-pointer" onclick="addToCart('توميه سورية', '15 $', 15, 'إضافات', this)" type="button">
+<i class="fa-solid fa-plus text-xs"></i> <span>أضف للطلب</span>
+</button>
+</div>
+<div class="meal-card rounded-2xl bg-neutral-900/90 border border-neutral-800 p-4 sm:p-5 flex flex-col justify-between" data-category="addons">
+<div>
+<div class="flex items-center justify-between mb-3">
+<span class="px-2.5 py-1 rounded-lg text-xs font-black bg-emerald-500/20 text-emerald-400 border border-emerald-500/30">إضافات</span>
+<span class="text-xl font-black text-amber-400 font-mono">10 $</span>
+</div>
+<h4 class="text-base sm:text-lg font-black text-white mb-1.5">طحينة بلدي فاخرة</h4>
+<p class="text-xs text-neutral-400 mb-4 leading-relaxed">سلطة طحينة سمسم صافي ومتبلة بالكمون والليمون</p>
+</div>
+<button class="add-to-cart-btn w-full min-h-[44px] py-2.5 rounded-xl font-bold text-sm bg-gradient-to-r from-orange-600 to-amber-500 hover:from-orange-500 hover:to-amber-400 text-white flex items-center justify-center gap-2 transition-all shadow-md active:scale-95 cursor-pointer" onclick="addToCart('طحينه بلدي', '10 $', 10, 'إضافات', this)" type="button">
+<i class="fa-solid fa-plus text-xs"></i> <span>أضف للطلب</span>
+</button>
+</div>
+<div class="meal-card rounded-2xl bg-neutral-900/90 border border-neutral-800 p-4 sm:p-5 flex flex-col justify-between" data-category="addons">
+<div>
+<div class="flex items-center justify-between mb-3">
+<span class="px-2.5 py-1 rounded-lg text-xs font-black bg-emerald-500/20 text-emerald-400 border border-emerald-500/30">إضافات</span>
+<span class="text-xl font-black text-amber-400 font-mono">10 $</span>
+</div>
+<h4 class="text-base sm:text-lg font-black text-white mb-1.5">سلطة خضراء &amp; عيش</h4>
+<p class="text-xs text-neutral-400 mb-4 leading-relaxed">سلطة طازة مقطعة يومياً مع عيش طازج سخن</p>
+</div>
+<button class="add-to-cart-btn w-full min-h-[44px] py-2.5 rounded-xl font-bold text-sm bg-gradient-to-r from-orange-600 to-amber-500 hover:from-orange-500 hover:to-amber-400 text-white flex items-center justify-center gap-2 transition-all shadow-md active:scale-95 cursor-pointer" onclick="addToCart('سلطه وعيش', '10 $', 10, 'إضافات', this)" type="button">
+<i class="fa-solid fa-plus text-xs"></i> <span>أضف للطلب</span>
+</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Interactive Order Form Section (Sends direct to WhatsApp with Delivery 01125361492) -->
+<section class="py-12 sm:py-16 relative z-20" id="order-section">
+<div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="bg-gradient-to-b from-neutral-900/95 to-neutral-950/95 border-2 border-orange-500/40 rounded-2xl sm:rounded-3xl p-5 sm:p-8 md:p-10 shadow-2xl relative overflow-hidden backdrop-blur-xl transition-all duration-500" id="order-card-box">
+<!-- Glow accents -->
+<div class="absolute -top-24 -right-24 w-64 h-64 bg-orange-600/20 rounded-full blur-3xl pointer-events-none"></div>
+<div class="absolute -bottom-24 -left-24 w-64 h-64 bg-amber-500/20 rounded-full blur-3xl pointer-events-none"></div>
+<div class="relative z-10">
+<div class="text-center max-w-xl mx-auto mb-6 sm:mb-8 space-y-2">
+<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-emerald-500/10 text-emerald-400 text-xs font-black border border-emerald-500/30">
+<i class="fa-brands fa-whatsapp text-sm"></i> إرسال الطلب مباشرة لرقم المطعم
+          </span>
+<h3 class="text-2xl sm:text-3xl font-black text-white">بيانات طلب التوصيل (دليفري)</h3>
+<p class="text-neutral-400 text-xs sm:text-sm">
+            اكتب اسمك، رقم هاتفك وعنوانك، وسيتم تجهيز رسالة مفصلة بوجباتك وإرسالها مباشرة لرقم التوصيل 
+            <a class="text-orange-400 font-mono font-bold hover:underline inline-flex items-center gap-1 cursor-pointer" href="tel:01125361492" onclick="window.location.href='tel:01125361492'" title="اضغط للاتصال المباشر"><i class="fa-solid fa-phone text-xs"></i> 01125361492</a>
+</p>
+</div>
+<!-- Alert Container for missing fields -->
+<div class="hidden mb-6 p-3 sm:p-4 rounded-xl bg-red-500/10 border border-red-500/40 text-red-400 text-xs sm:text-sm flex items-center gap-2 sm:gap-3" id="form-alert">
+<i class="fa-solid fa-triangle-exclamation text-base sm:text-lg shrink-0"></i>
+<span id="form-alert-msg">برجاء إكمال البيانات المطلوبة</span>
+</div>
+<form class="space-y-5 sm:space-y-6" id="delivery-form" onsubmit="submitOrder(event)">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-4 sm:gap-6">
+<!-- Customer Name -->
+<div class="space-y-1.5 sm:space-y-2">
+<label class="block text-xs sm:text-sm font-bold text-neutral-200" for="cust-name">
+<i class="fa-solid fa-user text-orange-400 ml-1.5"></i> اسم العميل الكريم <span class="text-red-500">*</span>
+</label>
+<input class="w-full min-h-[46px] px-3.5 sm:px-4 py-2.5 sm:py-3 rounded-xl bg-neutral-950 border border-neutral-700 focus:border-orange-500 focus:ring-2 focus:ring-orange-500/20 text-white placeholder-neutral-500 text-sm outline-none transition-all" id="cust-name" placeholder="مثال: أحمد محمد" required="" type="text"/>
+</div>
+<!-- Customer Phone -->
+<div class="space-y-1.5 sm:space-y-2">
+<label class="block text-xs sm:text-sm font-bold text-neutral-200" for="cust-phone">
+<i class="fa-solid fa-phone text-orange-400 ml-1.5"></i> رقم الهاتف للتواصل <span class="text-red-500">*</span>
+</label>
+<input class="w-full min-h-[46px] px-3.5 sm:px-4 py-2.5 sm:py-3 rounded-xl bg-neutral-950 border border-neutral-700 focus:border-orange-500 focus:ring-2 focus:ring-orange-500/20 text-white placeholder-neutral-500 text-sm outline-none transition-all text-right font-mono" id="cust-phone" placeholder="مثال: 010xxxxxxxx أو 011xxxxxxxx" required="" type="tel"/>
+</div>
+<!-- Detailed Delivery Address -->
+<div class="md:col-span-2 space-y-1.5 sm:space-y-2">
+<label class="block text-xs sm:text-sm font-bold text-neutral-200" for="cust-address">
+<i class="fa-solid fa-location-dot text-orange-400 ml-1.5"></i> عنوان التوصيل بالتفصيل (سمالوط) <span class="text-red-500">*</span>
+</label>
+<input class="w-full min-h-[46px] px-3.5 sm:px-4 py-2.5 sm:py-3 rounded-xl bg-neutral-950 border border-neutral-700 focus:border-orange-500 focus:ring-2 focus:ring-orange-500/20 text-white placeholder-neutral-500 text-sm outline-none transition-all" id="cust-address" placeholder="المنطقة، اسم الشارع، رقم العمارة، علامة مميزة..." required="" type="text"/>
+</div>
+<!-- Cart Summary & Notes -->
+<div class="md:col-span-2 space-y-2">
+<div class="flex items-center justify-between">
+<label class="text-xs sm:text-sm font-bold text-neutral-200">
+<i class="fa-solid fa-clipboard-list text-orange-400 ml-1.5"></i> الوجبات المختارة في الطلب
+                </label>
+<button class="text-xs text-red-400 hover:text-red-300 font-bold flex items-center gap-1 cursor-pointer transition-colors p-1" onclick="clearCart()" type="button">
+<i class="fa-solid fa-trash-can"></i> مسح السلة
+                </button>
+</div>
+<div class="p-3 sm:p-4 rounded-xl bg-neutral-950/80 border border-neutral-800 min-h-[80px] text-xs text-neutral-400 space-y-2 overflow-x-hidden" id="cart-items-display">
+<div class="text-neutral-500 italic py-3 text-center text-xs" id="empty-cart-hint">
+                  لم تقم باختيار وجبات بعد.. يمكنك الضغط على "أضف للطلب" من المنيو بالأعلى أو كتابة طلبك في الملاحظات بالأسفل.
+                </div>
+</div>
+<!-- Live Total Price Display -->
+<div class="hidden flex items-center justify-between p-3 rounded-xl bg-orange-950/30 border border-orange-500/30 text-neutral-200 text-xs sm:text-sm font-bold" id="cart-total-bar">
+<span>إجمالي الطلب المقدر:</span>
+<span class="text-base text-amber-400 font-mono font-black" id="cart-total-price">0 $</span>
+</div>
+</div>
+<!-- Additional Notes -->
+<div class="md:col-span-2 space-y-1.5 sm:space-y-2">
+<label class="block text-xs sm:text-sm font-bold text-neutral-200" for="cust-notes">
+<i class="fa-solid fa-comment-dots text-orange-400 ml-1.5"></i> ملاحظات إضافية على الطلب (تومية زيادة، عيش، حجم الساندوتش...)
+              </label>
+<textarea class="w-full px-3.5 sm:px-4 py-2.5 sm:py-3 rounded-xl bg-neutral-950 border border-neutral-700 focus:border-orange-500 focus:ring-2 focus:ring-orange-500/20 text-white placeholder-neutral-500 text-sm outline-none transition-all resize-none" id="cust-notes" placeholder="اكتب أي طلبات خاصة هنا..." rows="2"></textarea>
+</div>
+</div>
+<!-- Action Buttons (WhatsApp Submit & Quick Direct Call to 01125361492) -->
+<div class="pt-3 sm:pt-4 space-y-3">
+<button class="w-full min-h-[50px] sm:min-h-[56px] py-3.5 sm:py-4 px-4 rounded-xl sm:rounded-2xl font-black text-sm sm:text-base md:text-lg text-white bg-gradient-to-r from-orange-600 via-amber-500 to-orange-600 hover:from-orange-500 hover:to-amber-400 shadow-2xl shadow-orange-600/50 hover:shadow-orange-500/70 active:scale-[0.99] transition-all duration-300 flex items-center justify-center gap-2 sm:gap-3 border border-orange-400 animate-pulse-glow cursor-pointer" type="submit">
+<i class="fa-brands fa-whatsapp text-xl sm:text-2xl text-white"></i>
+<span class="text-center">إرسال الطلب لواتساب الدليفري (01125361492)</span>
+<i class="fa-solid fa-arrow-left text-xs sm:text-sm mr-1 hidden xs:inline"></i>
+</button>
+<a class="w-full min-h-[46px] py-3 sm:py-3.5 px-4 rounded-xl sm:rounded-2xl font-black text-xs sm:text-sm md:text-base text-amber-300 hover:text-white bg-neutral-900/90 hover:bg-neutral-850 border border-orange-500/40 hover:border-amber-400 shadow-lg flex items-center justify-center gap-2 transition-all cursor-pointer text-center" href="tel:01125361492" onclick="window.location.href='tel:01125361492'" title="اتصال هاتفي مباشر للتوصيل">
+<i class="fa-solid fa-phone-volume text-orange-400 text-sm sm:text-lg animate-bounce"></i>
+<span>أو اضغط للاتصال المباشر: <span class="font-mono text-white underline underline-offset-4 tracking-wider">01125361492</span></span>
+</a>
+<p class="text-center text-[11px] sm:text-xs text-neutral-400 mt-2">
+              بالضغط على الزر، سيتم فتح محادثة واتساب جاهزة مباشرة مع رقم مطعم الروبي لتأكيد الطلب بسرعة
+            </p>
+</div>
+</form>
+</div>
+</div>
+</div>
+</section>
+<!-- Original Menu Showcase Section (The User's uploaded photos) -->
+<section class="py-12 sm:py-14 bg-neutral-950/60 border-t border-neutral-800 scroll-mt-24" id="paper-menu-section">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="text-center max-w-xl mx-auto mb-8 sm:mb-10 space-y-2">
+<span class="text-xs font-bold text-orange-400 bg-orange-500/10 px-3 py-1 rounded-full border border-orange-500/20">
+        صور المنيو الرسمية
+      </span>
+<h3 class="text-2xl sm:text-3xl font-black text-white">المنيو الورقي الأصلي لمطعم الروبي</h3>
+<p class="text-xs sm:text-sm text-neutral-400">يمكنك معاينة بطاقتي المنيو الورقية بكامل التفاصيل والأسعار أو الضغط لتكبير الصورة</p>
+</div>
+<!-- Responsive Paper Menu Grid (Full width per page on mobile, 2 columns on tablet/desktop) -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6 sm:gap-8 items-start">
+<!-- Menu Page 1 -->
+<div class="bg-neutral-900 border border-neutral-800 rounded-2xl p-3 sm:p-4 shadow-xl hover:border-orange-500/50 transition-all">
+<div class="flex items-center justify-between mb-3 px-1">
+<span class="font-bold text-xs sm:text-sm text-neutral-200">الوجه الأول: قسم الوجبات والسوري والإضافات</span>
+<a class="text-[11px] text-orange-400 font-bold bg-orange-500/10 hover:bg-orange-500/25 px-2.5 py-1 rounded-lg border border-orange-500/30 flex items-center gap-1 cursor-pointer transition-colors" href="https://lh3.googleusercontent.com/aida-public/AB6AXuD3JPl1Ixm59EjiFj4JPSp02NpaBoyvWh9TLnnlrcQuPtkiz7TIjBrpaUd2MoWS1vIzxz1DwCcG-9WcAn7-TUYRvH_w4pUWdZ0WqfBSXjOg_ssq4ooUppdWESA4KKPvWZVvZ9RV-kxr54rjICDGiTSRNQ9OJ0lO_JEtJ3bt77O_osV8a1WoHd9JceSFU-noerkqtl4Fzvm-HUacMQLFaLGV9nx3y5ifPawNlI9V4JEv2hD5anSw22Mf8g" target="_blank">
+<i class="fa-solid fa-magnifying-glass-plus"></i> تكبير
+          </a>
+</div>
+<a class="block rounded-xl overflow-hidden border border-neutral-800 bg-black cursor-pointer group" href="https://lh3.googleusercontent.com/aida-public/AB6AXuD3JPl1Ixm59EjiFj4JPSp02NpaBoyvWh9TLnnlrcQuPtkiz7TIjBrpaUd2MoWS1vIzxz1DwCcG-9WcAn7-TUYRvH_w4pUWdZ0WqfBSXjOg_ssq4ooUppdWESA4KKPvWZVvZ9RV-kxr54rjICDGiTSRNQ9OJ0lO_JEtJ3bt77O_osV8a1WoHd9JceSFU-noerkqtl4Fzvm-HUacMQLFaLGV9nx3y5ifPawNlI9V4JEv2hD5anSw22Mf8g" target="_blank">
+<img alt="منيو مطعم الروبي - الوجه الأول" class="w-full h-auto object-contain group-hover:scale-102 transition-transform duration-500" loading="lazy" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD3JPl1Ixm59EjiFj4JPSp02NpaBoyvWh9TLnnlrcQuPtkiz7TIjBrpaUd2MoWS1vIzxz1DwCcG-9WcAn7-TUYRvH_w4pUWdZ0WqfBSXjOg_ssq4ooUppdWESA4KKPvWZVvZ9RV-kxr54rjICDGiTSRNQ9OJ0lO_JEtJ3bt77O_osV8a1WoHd9JceSFU-noerkqtl4Fzvm-HUacMQLFaLGV9nx3y5ifPawNlI9V4JEv2hD5anSw22Mf8g"/>
+</a>
+</div>
+<!-- Menu Page 2 -->
+<div class="bg-neutral-900 border border-neutral-800 rounded-2xl p-3 sm:p-4 shadow-xl hover:border-orange-500/50 transition-all">
+<div class="flex items-center justify-between mb-3 px-1">
+<span class="font-bold text-xs sm:text-sm text-neutral-200">الوجه الثاني: المشويات، السندوتشات، بيتزا وكريب</span>
+<a class="text-[11px] text-amber-400 font-bold bg-amber-500/10 hover:bg-amber-500/25 px-2.5 py-1 rounded-lg border border-amber-500/30 flex items-center gap-1 cursor-pointer transition-colors" href="https://lh3.googleusercontent.com/aida-public/AB6AXuD0gjfzruKnJdaxSJxGioGBJakbND-06berUpOhcIl06PDUfs4kGXbrGwOA4eK6g79EnY-pxyTaIoQe8Jzzhv7y72BWVhcYNR5Fnh8g54ZqBC9pPbW8RxwgtjgKVxoA5uZeaU6mUbpQRrdHEoRl8sSK9_YgJN622jDV12YHoHhgMsG-XdCc3S63enUvum9bSgjW5_xYC6UXy3q03TsYRme4izhQlCGxhqnG5g2YJfaxPJ2-xrohdpTvZA" target="_blank">
+<i class="fa-solid fa-magnifying-glass-plus"></i> تكبير
+          </a>
+</div>
+<a class="block rounded-xl overflow-hidden border border-neutral-800 bg-black cursor-pointer group" href="https://lh3.googleusercontent.com/aida-public/AB6AXuD0gjfzruKnJdaxSJxGioGBJakbND-06berUpOhcIl06PDUfs4kGXbrGwOA4eK6g79EnY-pxyTaIoQe8Jzzhv7y72BWVhcYNR5Fnh8g54ZqBC9pPbW8RxwgtjgKVxoA5uZeaU6mUbpQRrdHEoRl8sSK9_YgJN622jDV12YHoHhgMsG-XdCc3S63enUvum9bSgjW5_xYC6UXy3q03TsYRme4izhQlCGxhqnG5g2YJfaxPJ2-xrohdpTvZA" target="_blank">
+<img alt="منيو مطعم الروبي - الوجه الثاني" class="w-full h-auto object-contain group-hover:scale-102 transition-transform duration-500" loading="lazy" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD0gjfzruKnJdaxSJxGioGBJakbND-06berUpOhcIl06PDUfs4kGXbrGwOA4eK6g79EnY-pxyTaIoQe8Jzzhv7y72BWVhcYNR5Fnh8g54ZqBC9pPbW8RxwgtjgKVxoA5uZeaU6mUbpQRrdHEoRl8sSK9_YgJN622jDV12YHoHhgMsG-XdCc3S63enUvum9bSgjW5_xYC6UXy3q03TsYRme4izhQlCGxhqnG5g2YJfaxPJ2-xrohdpTvZA"/>
+</a>
+</div>
+</div>
+</div>
+</section>
+<!-- Footer with Contact Info & Socials (Fully Responsive Grid) -->
+<footer class="bg-black border-t border-neutral-800/80 pt-10 pb-8 text-neutral-400 text-sm">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 sm:gap-8 pb-8 border-b border-neutral-800">
+<!-- Brand Info -->
+<div class="space-y-3">
+<div class="flex items-center gap-2">
+<div class="w-9 h-9 rounded-xl bg-orange-500 flex items-center justify-center text-white font-black">
+<i class="fa-solid fa-utensils"></i>
+</div>
+<span class="text-xl font-black text-white">مطعم الروبي</span>
+</div>
+<p class="text-xs leading-relaxed text-neutral-400">
+          أفضل مذاق للمشويات، البروست المقرمش، الشاورما السوري، السندوتشات والكريب في سمالوط. نتشرف بخدمتكم دائماً بأعلى معايير الجودة والنظافة.
+        </p>
+</div>
+<!-- Working Hours & Contact -->
+<div class="space-y-2">
+<h5 class="text-white font-black text-sm sm:text-base">خدمة التوصيل والطلبات</h5>
+<p class="text-xs text-neutral-400">توصيل سريع وسيارات مجهزة لضمان وصول الوجبات ساخنة وطازة</p>
+<div class="pt-2 space-y-1.5">
+<a class="inline-flex items-center gap-2 text-orange-400 font-bold hover:underline cursor-pointer text-sm" href="tel:01125361492" onclick="window.location.href='tel:01125361492'" title="اضغط للاتصال المباشر 01125361492">
+<i class="fa-solid fa-phone-volume animate-pulse"></i> 01125361492
+          </a>
+<div class="text-xs text-neutral-400 flex items-center gap-2">
+<i class="fa-solid fa-location-dot text-amber-500"></i> المنيا - سمالوط - مطعم الروبي
+          </div>
+</div>
+</div>
+<!-- Direct Actions -->
+<div class="space-y-3">
+<h5 class="text-white font-black text-sm sm:text-base">روابط سريعة</h5>
+<div class="flex flex-col gap-2 text-xs font-semibold">
+<a class="hover:text-orange-400 transition-colors cursor-pointer py-0.5" href="#menu-section">قائمة الطعام (المنيو)</a>
+<a class="hover:text-orange-400 transition-colors cursor-pointer py-0.5" href="#order-section" onclick="scrollToOrderForm()">طلب أوردر دليفري مباشر</a>
+<a class="hover:text-orange-400 transition-colors cursor-pointer py-0.5" href="tel:01125361492" onclick="window.location.href='tel:01125361492'">اتصل بنا هاتفياً (01125361492)</a>
+<a class="hover:text-orange-400 transition-colors cursor-pointer py-0.5" href="#paper-menu-section" onclick="document.getElementById('paper-menu-section').scrollIntoView({behavior: 'smooth'})">عرض المنيو الأصلي</a>
+</div>
+</div>
+<!-- Dedicated Developer Widget in Footer -->
+<div class="space-y-3 p-4 rounded-2xl bg-neutral-900/60 border border-neutral-800 hover:border-amber-500/40 transition-all sm:col-span-2 lg:col-span-1">
+<div class="flex items-center gap-2">
+<div class="w-7 h-7 rounded-lg bg-amber-500/20 text-amber-400 flex items-center justify-center font-bold text-xs">
+<i class="fa-solid fa-laptop-code"></i>
+</div>
+<h5 class="text-white font-black text-sm">المطور: حازم الجارحي</h5>
+</div>
+<p class="text-[11px] text-neutral-400 leading-relaxed">
+          تصميم وتطوير المواقع والمتاجر الإلكترونية بأحدث التقنيات وأعلى معايير السرعة والتجاوب.
+        </p>
+<div class="flex items-center gap-2 pt-1">
+<a class="flex-1 min-h-[36px] py-1.5 px-2 rounded-lg bg-emerald-600/20 text-emerald-400 hover:bg-emerald-600 hover:text-white border border-emerald-500/30 text-xs font-bold text-center transition-all flex items-center justify-center gap-1.5" href="https://wa.me/201007872376" target="_blank">
+<i class="fa-brands fa-whatsapp"></i> واتساب
+          </a>
+<a class="flex-1 min-h-[36px] py-1.5 px-2 rounded-lg bg-blue-600/20 text-blue-400 hover:bg-blue-600 hover:text-white border border-blue-500/30 text-xs font-bold text-center transition-all flex items-center justify-center gap-1.5" href="https://www.facebook.com/share/1FGUf3rM56/" target="_blank">
+<i class="fa-brands fa-facebook-f"></i> فيسبوك
+          </a>
+<button class="min-h-[36px] px-3 rounded-lg bg-neutral-800 hover:bg-amber-500 hover:text-black text-neutral-300 text-xs transition-colors cursor-pointer" onclick="openDevModal()" title="تفاصيل المطور" type="button">
+<i class="fa-solid fa-circle-info"></i>
+</button>
+</div>
+</div>
+</div>
+<!-- Bottom Copyright & Developer Credit -->
+<div class="pt-6 flex flex-col sm:flex-row items-center justify-between text-xs text-neutral-500 gap-3 text-center sm:text-right">
+<div>جميع الحقوق محفوظة © مطعم الروبي - سمالوط</div>
+<div class="flex items-center gap-2 text-neutral-400 flex-wrap justify-center">
+<span>تصميم وتطوير:</span>
+<button class="text-amber-400 font-bold hover:underline inline-flex items-center gap-1 cursor-pointer transition-colors" onclick="openDevModal()">
+<i class="fa-solid fa-code text-[11px]"></i>
+          المبرمج حازم الجارحي
+        </button>
+<span class="text-neutral-600">|</span>
+<a class="text-emerald-400 font-mono hover:underline" href="tel:+201007872376">01007872376</a>
+</div>
+</div>
+</div>
+</footer>
+<!-- Developer Interactive Modal (Hazem El-Garhy) - Responsive 95% on Mobile -->
+<div class="fixed inset-0 z-50 flex items-center justify-center bg-black/85 backdrop-blur-md hidden opacity-0 transition-opacity duration-300 p-3 sm:p-4" id="dev-modal" onclick="handleDevModalBackdrop(event)">
+<div class="bg-gradient-to-b from-neutral-900 via-neutral-900 to-neutral-950 border-2 border-amber-500/50 rounded-2xl sm:rounded-3xl p-5 sm:p-7 max-w-lg w-[95%] sm:w-full relative shadow-2xl overflow-hidden transform scale-95 transition-transform duration-300 max-h-[90vh] overflow-y-auto" id="dev-modal-card">
+<!-- Background ambient glow -->
+<div class="absolute -top-20 -left-20 w-48 h-48 bg-amber-500/20 rounded-full blur-3xl pointer-events-none"></div>
+<div class="absolute -bottom-20 -right-20 w-48 h-48 bg-orange-600/20 rounded-full blur-3xl pointer-events-none"></div>
+<!-- Close Button -->
+<button class="absolute top-4 left-4 w-9 h-9 rounded-full bg-neutral-800/80 hover:bg-neutral-700 text-neutral-400 hover:text-white flex items-center justify-center border border-neutral-700 transition-colors cursor-pointer z-10" onclick="closeDevModal()" title="إغلاق" type="button">
+<i class="fa-solid fa-xmark text-base"></i>
+</button>
+<div class="relative z-10 text-center space-y-4 sm:space-y-5">
+<!-- Avatar & Badge -->
+<div class="relative inline-block mx-auto pt-1">
+<div class="w-16 h-16 sm:w-20 sm:h-20 rounded-2xl bg-gradient-to-tr from-amber-600 to-orange-500 flex items-center justify-center shadow-xl shadow-amber-500/30 text-white text-2xl sm:text-3xl border-2 border-amber-400">
+<i class="fa-solid fa-laptop-code"></i>
+</div>
+<span class="absolute -bottom-2 -right-2 bg-emerald-500 text-black text-[10px] font-black px-2 py-0.5 rounded-full border border-black flex items-center gap-1 shadow">
+<span class="w-1.5 h-1.5 rounded-full bg-black animate-ping"></span> متاح للمشاريع
+        </span>
+</div>
+<!-- Header Info -->
+<div>
+<h4 class="text-xl sm:text-2xl font-black text-white flex items-center justify-center gap-2">
+<span>المبرمج حازم الجارحي</span>
+<i class="fa-solid fa-circle-check text-blue-400 text-sm" title="مطور معتمد"></i>
+</h4>
+<p class="text-amber-400 font-mono text-xs sm:text-sm font-bold tracking-wide mt-1">Hazem El-Garhy | Web Developer</p>
+</div>
+<!-- Bio -->
+<p class="text-neutral-300 text-xs sm:text-sm leading-relaxed bg-neutral-950/70 p-3 sm:p-4 rounded-xl sm:rounded-2xl border border-neutral-800 text-right">
+        مطور ومصمم ويب متخصص في برمجة وتطوير مواقع المطاعم، المتاجر الإلكترونية، والصفحات التعريفية التفاعلية بأعلى معايير السرعة وتجربة المستخدم الحديثة. يسعدني تنفيذ فكرتك البرمجية بدقة واحترافية.
+      </p>
+<!-- Developer Contact Buttons -->
+<div class="space-y-2.5 sm:space-y-3 pt-1">
+<!-- WhatsApp Button -->
+<a class="w-full min-h-[46px] py-3 sm:py-3.5 px-4 rounded-xl bg-gradient-to-r from-emerald-600 to-teal-500 hover:from-emerald-500 hover:to-teal-400 text-white font-black text-xs sm:text-sm flex items-center justify-between shadow-lg shadow-emerald-600/30 active:scale-[0.99] transition-all cursor-pointer border border-emerald-400/40" href="https://wa.me/201007872376" target="_blank">
+<div class="flex items-center gap-2 sm:gap-2.5">
+<i class="fa-brands fa-whatsapp text-lg sm:text-xl"></i>
+<span>تواصل واتساب مباشرة</span>
+</div>
+<span class="font-mono text-[11px] sm:text-xs font-bold tracking-wider bg-black/30 px-2 py-0.5 sm:py-1 rounded-md sm:rounded-lg">01007872376</span>
+</a>
+<!-- Facebook Button -->
+<a class="w-full min-h-[46px] py-3 sm:py-3.5 px-4 rounded-xl bg-gradient-to-r from-blue-700 to-blue-600 hover:from-blue-600 hover:to-blue-500 text-white font-black text-xs sm:text-sm flex items-center justify-between shadow-lg shadow-blue-600/30 active:scale-[0.99] transition-all cursor-pointer border border-blue-400/40" href="https://www.facebook.com/share/1FGUf3rM56/" target="_blank">
+<div class="flex items-center gap-2 sm:gap-2.5">
+<i class="fa-brands fa-facebook-f text-base sm:text-lg"></i>
+<span>الصفحة الشخصية على فيسبوك</span>
+</div>
+<i class="fa-solid fa-arrow-left text-xs"></i>
+</a>
+<!-- Phone Call Button -->
+<a class="w-full min-h-[44px] py-2.5 sm:py-3 px-4 rounded-xl bg-neutral-950 hover:bg-neutral-800 text-neutral-300 hover:text-white font-bold text-xs sm:text-sm flex items-center justify-center gap-2 border border-neutral-700 transition-colors cursor-pointer" href="tel:+201007872376">
+<i class="fa-solid fa-phone-flip text-amber-400"></i>
+<span>اتصال هاتفي مباشر: <span class="font-mono text-amber-300">01007872376</span></span>
+</a>
+</div>
+<!-- Close footer button -->
+<div class="pt-1">
+<button class="w-full min-h-[42px] py-2.5 rounded-xl bg-neutral-800 hover:bg-neutral-700 text-neutral-300 text-xs font-bold transition-colors cursor-pointer" onclick="closeDevModal()" type="button">
+          إغلاق النافذة
+        </button>
+</div>
+</div>
+</div>
+</div>
+<!-- Notification Toast for Add to Cart -->
+<div class="fixed bottom-4 sm:bottom-6 left-4 sm:left-6 z-50 transform translate-y-24 opacity-0 transition-all duration-300 pointer-events-none bg-neutral-900 border border-orange-500 text-white px-4 sm:px-5 py-2.5 sm:py-3 rounded-xl shadow-2xl flex items-center gap-2.5 sm:gap-3 max-w-[90vw]" id="toast">
+<i class="fa-solid fa-circle-check text-emerald-400 text-base sm:text-lg shrink-0"></i>
+<span class="text-xs sm:text-sm font-bold truncate" id="toast-message">تمت إضافة الوجبة للطلب بنجاح!</span>
+</div>
+<!-- Celebratory Success Modal -->
+<div class="fixed inset-0 z-50 flex items-center justify-center bg-black/80 backdrop-blur-sm hidden opacity-0 transition-opacity duration-300 p-4" id="order-success-modal">
+<div class="bg-neutral-900 border-2 border-emerald-500/80 rounded-2xl sm:rounded-3xl p-5 sm:p-8 max-w-md w-full text-center space-y-4 shadow-2xl">
+<div class="w-14 h-14 sm:w-16 sm:h-16 rounded-full bg-emerald-500/20 text-emerald-400 mx-auto flex items-center justify-center text-2xl sm:text-3xl animate-bounce">
+<i class="fa-solid fa-circle-check"></i>
+</div>
+<h4 class="text-xl sm:text-2xl font-black text-white">تم تجهيز طلبك بنجاح!</h4>
+<p class="text-neutral-300 text-xs sm:text-sm leading-relaxed">
+      تم فتح واتساب للتواصل مع خدمة عملاء <strong class="text-orange-400">مطعم الروبي</strong> وتأكيد طلبك فورا على الرقم <a class="font-mono text-amber-400 underline" href="tel:01125361492" onclick="window.location.href='tel:01125361492'">01125361492</a>.
+    </p>
+<div class="pt-2 flex flex-col sm:flex-row justify-center gap-2.5 sm:gap-3">
+<a class="px-5 py-2.5 sm:py-3 rounded-xl bg-orange-500 hover:bg-orange-600 text-white font-black text-xs sm:text-sm transition-all flex items-center justify-center gap-2 cursor-pointer" href="tel:01125361492" onclick="window.location.href='tel:01125361492'">
+<i class="fa-solid fa-phone"></i> اتصال هاتفي الآن
+      </a>
+<button class="px-6 py-2.5 sm:py-3 rounded-xl bg-neutral-800 hover:bg-neutral-700 text-neutral-200 font-bold text-xs sm:text-sm transition-all cursor-pointer" onclick="closeSuccessModal()" type="button">
+        حسناً، تم
+      </button>
+</div>
+</div>
+</div>
+<!-- Interactive JavaScript Logic -->
+<script>
+    // Cart Data Structure: [{ id, title, priceStr, unitPrice, qty, category }]
+    let cart = [];
+
+    // Mobile Hamburger Navigation Controls
+    function toggleMobileNav() {
+      const menu = document.getElementById('mobile-nav-menu');
+      const icon = document.getElementById('mobile-menu-icon');
+      if (!menu) return;
+
+      const isHidden = menu.classList.contains('hidden');
+      if (isHidden) {
+        menu.classList.remove('hidden');
+        if (icon) {
+          icon.classList.remove('fa-bars');
+          icon.classList.add('fa-xmark');
+        }
+      } else {
+        closeMobileNav();
+      }
+    }
+
+    function closeMobileNav() {
+      const menu = document.getElementById('mobile-nav-menu');
+      const icon = document.getElementById('mobile-menu-icon');
+      if (menu) menu.classList.add('hidden');
+      if (icon) {
+        icon.classList.remove('fa-xmark');
+        icon.classList.add('fa-bars');
+      }
+    }
+
+    // Smooth Scroll Helper that highlights the Order Form
+    function scrollToOrderForm() {
+      const formSection = document.getElementById('order-section');
+      const formBox = document.getElementById('order-card-box');
+      if (formSection) {
+        formSection.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        if (formBox) {
+          formBox.classList.add('highlight-glow');
+          setTimeout(() => {
+            formBox.classList.remove('highlight-glow');
+          }, 1500);
+        }
+      }
+    }
+
+    // Developer Modal Controls
+    function openDevModal() {
+      const modal = document.getElementById('dev-modal');
+      const card = document.getElementById('dev-modal-card');
+      if (!modal) return;
+      modal.classList.remove('hidden');
+      setTimeout(() => {
+        modal.classList.remove('opacity-0');
+        if (card) {
+          card.classList.remove('scale-95');
+          card.classList.add('scale-100');
+        }
+      }, 20);
+    }
+
+    function closeDevModal() {
+      const modal = document.getElementById('dev-modal');
+      const card = document.getElementById('dev-modal-card');
+      if (!modal) return;
+      if (card) {
+        card.classList.remove('scale-100');
+        card.classList.add('scale-95');
+      }
+      modal.classList.add('opacity-0');
+      setTimeout(() => {
+        modal.classList.add('hidden');
+      }, 300);
+    }
+
+    function handleDevModalBackdrop(e) {
+      if (e.target.id === 'dev-modal') {
+        closeDevModal();
+      }
+    }
+
+    // Filter Menu Categories with smooth transition and active tab glow
+    function filterCategory(category, button) {
+      const buttons = document.querySelectorAll('.category-btn');
+      buttons.forEach(btn => btn.classList.remove('active'));
+      if (button) {
+        button.classList.add('active');
+        // Scroll button into view horizontally if in scrollable mobile container
+        button.scrollIntoView({ behavior: 'smooth', block: 'nearest', inline: 'center' });
+      }
+
+      const cards = document.querySelectorAll('.meal-card');
+      cards.forEach(card => {
+        if (category === 'all' || card.dataset.category === category) {
+          card.style.display = 'flex';
+          card.style.opacity = '0';
+          card.style.transform = 'translateY(12px)';
+          setTimeout(() => {
+            card.style.opacity = '1';
+            card.style.transform = 'translateY(0)';
+          }, 40);
+        } else {
+          card.style.display = 'none';
+        }
+      });
+    }
+
+    // Add Meal to Cart with Quantity Handling & Button Animation
+    function addToCart(title, priceStr, numericPrice, category, btnElement) {
+      // Check if already in cart
+      const existing = cart.find(item => item.title === title);
+      if (existing) {
+        existing.qty += 1;
+      } else {
+        cart.push({
+          id: Date.now() + Math.random(),
+          title: title,
+          priceStr: priceStr,
+          unitPrice: numericPrice || 0,
+          qty: 1,
+          category: category || 'عام'
+        });
+      }
+
+      // Visual button feedback animation
+      if (btnElement) {
+        const originalContent = btnElement.innerHTML;
+        btnElement.innerHTML = `<i class="fa-solid fa-check text-xs"></i> <span>تمت الإضافة ✓</span>`;
+        btnElement.classList.remove('from-orange-600', 'to-amber-500');
+        btnElement.classList.add('from-emerald-600', 'to-teal-500');
+        
+        setTimeout(() => {
+          btnElement.innerHTML = originalContent;
+          btnElement.classList.remove('from-emerald-600', 'to-teal-500');
+          btnElement.classList.add('from-orange-600', 'to-amber-500');
+        }, 1200);
+      }
+
+      updateCartDisplay();
+      showToast(`تمت إضافة "${title}" إلى سلة الطلب بنجاح!`);
+    }
+
+    // Change Item Quantity
+    function changeQty(id, delta) {
+      const item = cart.find(i => i.id === id);
+      if (!item) return;
+
+      item.qty += delta;
+      if (item.qty <= 0) {
+        cart = cart.filter(i => i.id !== id);
+      }
+      updateCartDisplay();
+    }
+
+    // Remove single item from cart
+    function removeFromCart(id) {
+      cart = cart.filter(item => item.id !== id);
+      updateCartDisplay();
+      showToast('تم حذف الوجبة من السلة');
+    }
+
+    // Clear entire cart
+    function clearCart() {
+      if (cart.length === 0) {
+        showToast('السلة فارغة بالفعل');
+        return;
+      }
+      cart = [];
+      updateCartDisplay();
+      showToast('تم مسح سلة الطلب بالكامل');
+    }
+
+    // Calculate total cost for known priced items
+    function calculateTotal() {
+      let total = 0;
+      let hasCustom = false;
+      cart.forEach(item => {
+        if (item.unitPrice > 0) {
+          total += item.unitPrice * item.qty;
+        } else {
+          hasCustom = true;
+        }
+      });
+      return { total, hasCustom };
+    }
+
+    // Update Cart UI display & Cart Counter
+    function updateCartDisplay() {
+      const countEl = document.getElementById('cart-count');
+      const container = document.getElementById('cart-items-display');
+      const totalBar = document.getElementById('cart-total-bar');
+      const totalPriceEl = document.getElementById('cart-total-price');
+
+      // Total items count
+      const totalCount = cart.reduce((acc, item) => acc + item.qty, 0);
+      if (countEl) countEl.innerText = totalCount;
+
+      if (!container) return;
+
+      if (cart.length === 0) {
+        container.innerHTML = `
+          <div class="text-neutral-500 italic py-3 text-center text-xs" id="empty-cart-hint">
+            لم تقم باختيار وجبات بعد.. يمكنك الضغط على "أضف للطلب" من المنيو بالأعلى أو كتابة طلبك في الملاحظات بالأسفل.
+          </div>
+        `;
+        if (totalBar) totalBar.classList.add('hidden');
+        return;
+      }
+
+      let html = '<div class="space-y-2 sm:space-y-2.5">';
+      cart.forEach((item, index) => {
+        const itemTotal = item.unitPrice > 0 ? (item.unitPrice * item.qty) + ' $' : item.priceStr;
+        html += `
+          <div class="flex items-center justify-between bg-neutral-900/90 px-2.5 sm:px-3 py-2 rounded-xl border border-neutral-800 hover:border-neutral-700 transition-colors gap-2">
+            <div class="flex items-center gap-2 overflow-hidden min-w-0 flex-1">
+              <span class="w-5 h-5 rounded-full bg-orange-500/20 text-orange-400 flex items-center justify-center font-bold text-[10px] sm:text-xs shrink-0">${index + 1}</span>
+              <div class="truncate">
+                <span class="font-bold text-white text-xs sm:text-sm truncate block">${item.title}</span>
+                <span class="text-amber-400 font-mono text-[10px] sm:text-xs">(${item.priceStr})</span>
+              </div>
+            </div>
+            
+            <div class="flex items-center gap-1.5 sm:gap-3 shrink-0">
+              <!-- Qty Controls -->
+              <div class="flex items-center bg-black rounded-lg border border-neutral-700 px-1 py-0.5">
+                <button type="button" onclick="changeQty(${item.id}, -1)" class="w-5 sm:w-6 h-5 sm:h-6 flex items-center justify-center text-neutral-400 hover:text-white transition-colors cursor-pointer text-xs font-black" title="تقليل">-</button>
+                <span class="w-5 sm:w-6 text-center font-mono font-bold text-xs text-orange-400">${item.qty}</span>
+                <button type="button" onclick="changeQty(${item.id}, 1)" class="w-5 sm:w-6 h-5 sm:h-6 flex items-center justify-center text-neutral-400 hover:text-white transition-colors cursor-pointer text-xs font-black" title="زيادة">+</button>
+              </div>
+
+              <!-- Subtotal per item -->
+              <span class="text-xs font-mono font-bold text-neutral-300 min-w-[40px] text-center">${itemTotal}</span>
+
+              <!-- Delete Button -->
+              <button type="button" onclick="removeFromCart(${item.id})" class="text-red-400 hover:text-red-300 p-1 sm:p-1.5 transition-colors cursor-pointer" title="حذف الوجبة">
+                <i class="fa-solid fa-trash-can text-xs"></i>
+              </button>
+            </div>
+          </div>
+        `;
+      });
+      html += '</div>';
+      container.innerHTML = html;
+
+      // Update total price bar
+      if (totalBar && totalPriceEl) {
+        const { total, hasCustom } = calculateTotal();
+        totalPriceEl.innerText = `${total} $ ${hasCustom ? '(+ أصناف حسب الطلب)' : ''}`;
+        totalBar.classList.remove('hidden');
+      }
+    }
+
+    // Toast notification
+    let toastTimeout;
+    function showToast(msg) {
+      const toast = document.getElementById('toast');
+      const toastMsg = document.getElementById('toast-message');
+      if (!toast || !toastMsg) return;
+
+      toastMsg.innerText = msg;
+      toast.classList.remove('translate-y-24', 'opacity-0');
+      toast.classList.add('translate-y-0', 'opacity-100');
+
+      clearTimeout(toastTimeout);
+      toastTimeout = setTimeout(() => {
+        toast.classList.add('translate-y-24', 'opacity-0');
+        toast.classList.remove('translate-y-0', 'opacity-100');
+      }, 2600);
+    }
+
+    // Modal Control
+    function showSuccessModal() {
+      const modal = document.getElementById('order-success-modal');
+      if (modal) {
+        modal.classList.remove('hidden');
+        setTimeout(() => {
+          modal.classList.remove('opacity-0');
+        }, 20);
+      }
+    }
+
+    function closeSuccessModal() {
+      const modal = document.getElementById('order-success-modal');
+      if (modal) {
+        modal.classList.add('opacity-0');
+        setTimeout(() => {
+          modal.classList.add('hidden');
+        }, 300);
+      }
+    }
+
+    // Submit Order directly to WhatsApp with validation and rich formatting
+    function submitOrder(e) {
+      e.preventDefault();
+
+      const nameEl = document.getElementById('cust-name');
+      const phoneEl = document.getElementById('cust-phone');
+      const addressEl = document.getElementById('cust-address');
+      const notesEl = document.getElementById('cust-notes');
+      const alertBox = document.getElementById('form-alert');
+      const alertMsg = document.getElementById('form-alert-msg');
+
+      const name = nameEl.value.trim();
+      const phone = phoneEl.value.trim();
+      const address = addressEl.value.trim();
+      const notes = notesEl.value.trim();
+
+      // Form validation
+      if (!name || !phone || !address) {
+        alertMsg.innerText = 'برجاء كتابة الاسم، رقم الهاتف، وعنوان التوصيل كاملاً!';
+        alertBox.classList.remove('hidden');
+        return;
+      }
+
+      if (cart.length === 0 && !notes) {
+        alertMsg.innerText = 'برجاء اختيار وجبة واحدة على الأقل من المنيو أو كتابة تفاصيل طلبك في الملاحظات!';
+        alertBox.classList.remove('hidden');
+        return;
+      }
+
+      alertBox.classList.add('hidden');
+
+      // Calculate Total
+      const { total, hasCustom } = calculateTotal();
+
+      // Format WhatsApp message
+      let message = `*طلب دليفري جديد من موقع مطعم الروبي* 🍗🍔%0A`;
+      message += `--------------------------------%0A`;
+      message += `👤 *اسم العميل:* ${encodeURIComponent(name)}%0A`;
+      message += `📞 *رقم الهاتف:* ${encodeURIComponent(phone)}%0A`;
+      message += `📍 *عنوان التوصيل:* ${encodeURIComponent(address)}%0A`;
+      message += `--------------------------------%0A`;
+
+      if (cart.length > 0) {
+        message += `📋 *الوجبات المطلوبة:*%0A`;
+        cart.forEach((item, index) => {
+          message += ` ${index + 1}- ${encodeURIComponent(item.title)} × ${item.qty} (${encodeURIComponent(item.priceStr)})%0A`;
+        });
+        if (total > 0) {
+          message += `💰 *إجمالي الحساب المقدر:* ${total} $ ${hasCustom ? '(بالإضافة لأصناف محددة حسب الطلب)' : ''}%0A`;
+        }
+      } else {
+        message += `📋 *الوجبات المطلوبة:* (مدونة بالملاحظات أدناه)%0A`;
+      }
+
+      if (notes) {
+        message += `--------------------------------%0A`;
+        message += `📝 *ملاحظات خاصة:* ${encodeURIComponent(notes)}%0A`;
+      }
+
+      message += `--------------------------------%0A`;
+      message += `🛵 *برجاء تأكيد استلام الطلب وتحديد الوقت المقدر للوصول. شكراً لكم!*`;
+
+      // Official Restaurant Phone Number from Menu: 01125361492 (Egypt international prefix 20)
+      const restaurantNumber = '201125361492';
+      const whatsappUrl = `https://wa.me/${restaurantNumber}?text=${message}`;
+
+      // Show confirmation celebration modal
+      showSuccessModal();
+
+      // Open WhatsApp directly
+      setTimeout(() => {
+        window.open(whatsappUrl, '_blank');
+      }, 700);
+    }
+  </script>
+</body></html>
